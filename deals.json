@@ -1,189 +1,357 @@
 {
-  "updated": "2026-11-29 18:38 UTC",
-  "count": 72,
+  "updated": "2026-11-30 00:49 UTC",
+  "count": 67,
   "deals": [
     {
-      "id": "Slickdeals-671568",
-      "title": "Apple MacBook Pro Laptop: M6 Chip, 14\" Liquid Retina, 32GB RAM, 1TB SSD (2026) $2149 + Free S&H",
-      "description": "black [amazon.com]  \n \n*$2149 + Free S/H*",
-      "link": "https://slickdeals.net/f/20412975-amazon-14-apple-macbook-pro-m6-laptop-12-core-cpu-12-core-gpu-32gb-memory-1tb-ssd-2149-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "id": "Slickdeals-013517",
+      "title": "27\" Lenovo Legion LOQ 27-10 1080p 200Hz 0.5ms IPS HDR10 Gaming Monitor $120 & More + Free S&H",
+      "description": "Lenovo Legion LOQ 27-10 Gaming Monitor, 27\" FHD, Flat IPS, 200Hz, 0.5ms MPRT, AMD FreeSync Premium, ... [amazon.com] $119.99 \n \nLenovo Legion LOQ 32Q-10 Gaming Monitor, 31.5\" QHD, Flat, VA, 180Hz,...",
+      "link": "https://slickdeals.net/f/20429457-lenovo-legion-loq-27-10-gaming-monitor-27-fhd-flat-ips-200hz-0-5ms-mprt-amd-freesync-premium-hdr10-tilt-stand-2x-hdmi-2-1-and-dp-1-4-raven-black-119-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "source": "Slickdeals",
       "retailer": "Amazon",
       "category": "Electronics & Tech",
       "discount": null,
-      "date_iso": "2026-11-29T18:35:34+00:00",
-      "date_display": "Nov 29, 06:35 PM"
+      "date_iso": "2026-11-30T00:46:01+00:00",
+      "date_display": "Nov 30, 12:46 AM"
     },
     {
-      "id": "Slickdeals-010147",
-      "title": "15.3\" Apple MacBook Air (Midnight, 2026): M5 10-Core Chip, 16GB RAM, 512GB SSD $1199 + Free S&H",
-      "description": "Amazon [amazon.com] has *15\u2033 Apple MacBook Air Laptop with M5 chip *(16GB RAM, 512GB SSD, Midnight) for *$1196.10*. \n*Shipping is free*. \n* *16GB Unified Memory | 512GB SSD Storage* \n  * Midnight...",
-      "link": "https://slickdeals.net/f/20375277-1196-10-15-apple-macbook-air-laptop-with-m5-chip-16gb-ram-512gb-ssd-midnight-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-11-29T18:34:19+00:00",
-      "date_display": "Nov 29, 06:34 PM"
-    },
-    {
-      "id": "Slickdeals-684234",
-      "title": "Prime Members: UGREEN Sale: 6.6-ft 240W USB-C Cable w/ Digital Display $15.20 & More + Free S&H",
-      "description": "*UGREEN GROUP LIMITED via Amazon*[LIST][*]UGREEN USB-C to USB-C 240W Fast Charging Cable with Digital Display for Real-Time Power Monitoring [amazon.com](originally $26.99) on sale for...",
-      "link": "https://slickdeals.net/f/20371581-prime-members-ugreen-sale-6-6-ft-240w-usb-c-cable-w-digital-display-15-20-more-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-11-29T18:32:42+00:00",
-      "date_display": "Nov 29, 06:32 PM"
-    },
-    {
-      "id": "Slickdeals-909950",
-      "title": "2-Pk Minlu 3-Port Up to 65W USB-C GaN PPS Fast Chargers w/ 2x 6-ft 100W Cables $16",
-      "description": "2 pack - 65W USB C Charger Block, MINLU GaN 3-Port Compact Fast PPS Wall Charger with 100W 2 in 1 USB-C - BF Deal \n \nhttps://www.amazon.com/dp/B0F27R7CKB \n \nPrevious lowest on SD - $28...",
-      "link": "https://slickdeals.net/f/20433792-2-pk-minlu-3-port-up-to-65w-usb-c-gan-pps-fast-chargers-w-2x-6-ft-100w-cables-16?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Amazon",
-      "category": "Tools & Hardware",
-      "discount": null,
-      "date_iso": "2026-11-29T18:09:57+00:00",
-      "date_display": "Nov 29, 06:09 PM"
-    },
-    {
-      "id": "Slickdeals-593489",
-      "title": "50\" Insignia F50 4K UHD LED Smart Fire TV $130 + Free S&H",
-      "description": "Best Buy via Amazon has *50\" Insignia F50 LED 4K UHD Smart Fire TV* (NS-50F502NA26) on sale for *$129.99*. *Shipping is free*. \n \nBest Buy has *50\" Insignia F50 LED 4K UHD Smart Fire TV*...",
-      "link": "https://slickdeals.net/f/20432841-50-insignia-f50-4k-uhd-led-smart-fire-tv-130-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-11-29T17:40:56+00:00",
-      "date_display": "Nov 29, 05:40 PM"
-    },
-    {
-      "id": "Slickdeals-385503",
-      "title": "Costco Members: Apple Mac Mini (2024): M4 10-Core, 16GB RAM, 512GB SSD $600 or less + Free S&H",
-      "description": "I just noticed this drop in price from yesterday's price of $699.99 to $599.97. Must be a Costco member to log in, and if you have the $50 off a $500 purchase it brings it down to $549.97.The fact...",
-      "link": "https://slickdeals.net/f/20434581-costco-members-apple-mac-mini-2024-m4-10-core-16gb-ram-512gb-ssd-600-or-less-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Various",
-      "category": "Electronics & Tech",
-      "discount": 50,
-      "date_iso": "2026-11-29T17:35:20+00:00",
-      "date_display": "Nov 29, 05:35 PM"
-    },
-    {
-      "id": "Slickdeals-373755",
-      "title": "Nike Men's MC Trainer 4 Training Shoes (Pencil Point/Photon Dust/Brown/Grey) $34.50 + Free S&H",
-      "description": "Nike [nike.com] has *Nike Men's MC Trainer 4 Training Shoes (Pencil Point/Photon Dust/Gum Medium Brown/Dark Smoke Grey)* on sale for $55.97 - 25% off when you apply promo code BFRIDAY -> CYBER at...",
-      "link": "https://slickdeals.net/f/20425623-nike-men-s-mc-trainer-4-training-shoes-pencil-point-photon-dust-brown-grey-34-50-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "id": "Slickdeals-127551",
+      "title": "Nike Men's Pegasus 42 Road Running Shoes (Photon Dust/Volt/White/Black) $59.25 + Free S&H",
+      "description": "Nike [nike.com] has *Nike Men's Pegasus 42 Road Running Shoes (Photon Dust/Volt/White/Black)* on sale for $78.97 - 25% off when you apply promo code CYBER at checkout = *$59.23*. Shipping is free for.",
+      "link": "https://slickdeals.net/f/20436660-nike-men-s-pegasus-42-road-running-shoes-photon-dust-volt-white-black-59-23-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "source": "Slickdeals",
       "retailer": "Various",
       "category": "Sporting Goods",
       "discount": 25,
-      "date_iso": "2026-11-29T17:24:28+00:00",
-      "date_display": "Nov 29, 05:24 PM"
+      "date_iso": "2026-11-30T00:42:38+00:00",
+      "date_display": "Nov 30, 12:42 AM"
     },
     {
-      "id": "Slickdeals-393325",
-      "title": "13.6\" Apple MacBook Air Laptop (2026) w/ M5 Chip, 24GB RAM & 1TB SSD $1400 + Free S&H",
-      "description": "* 24GB Unified Memory | 1TB SSD Storage *$1399* \n  * Midnight [amazon.com] \n  * Silver [amazon.com] \n  * Starlight [amazon.com]",
-      "link": "https://slickdeals.net/f/20401920-apple-2026-macbook-air-13-m5-laptop-24gb-ram-1tb-ssd-1399-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "id": "Slickdeals-486541",
+      "title": "Samsung 36\" 27.4 cu. ft. Standard Depth Side-by-Side Refrigerator $924 + Free S&H",
+      "description": "Home Depot has *Samsung 36\" 27.4 cu. ft. Standard Depth Side-by-Side Refrigerator* (Stainless Steel, RS27T5200SR) on sale for $999 - $75 off (discount auto-applied in cart) = *$924*. *Shipping is...",
+      "link": "https://slickdeals.net/f/20430807-samsung-36-in-27-4-cu-ft-standard-depth-side-by-side-refrigerator-in-fingerprint-resistant-stainless-steel-924-home-depot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "retailer": "Home Depot",
+      "category": "Electronics & Tech",
+      "discount": 75,
+      "date_iso": "2026-11-30T00:39:47+00:00",
+      "date_display": "Nov 30, 12:39 AM"
+    },
+    {
+      "id": "Slickdeals-411145",
+      "title": "65\" Samsung S85H Series OLED 4K 120Hz Smart TV (2026) + Xbox Nano Controller $949 + Free S&H",
+      "description": "Amazon [amazon.com] has *65\" Samsung S85H Series OLED 4K 120Hz Smart TV (2026) w/ Xbox Nano Controller* on sale for *$948.99*. *Shipping is free*. \n \n*Compiled From Merchant's Product...",
+      "link": "https://slickdeals.net/f/20435151-65-samsung-s85h-series-oled-4k-120hz-smart-tv-2026-xbox-nano-controller-949-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "source": "Slickdeals",
       "retailer": "Amazon",
       "category": "Electronics & Tech",
       "discount": null,
-      "date_iso": "2026-11-29T17:22:02+00:00",
-      "date_display": "Nov 29, 05:22 PM"
+      "date_iso": "2026-11-30T00:35:37+00:00",
+      "date_display": "Nov 30, 12:35 AM"
     },
     {
-      "id": "Slickdeals-419271",
-      "title": "eufy Security C31 Indoor/Outdoor Color Night Vision Camera (various colors) $38 + Free S&H",
-      "description": "Update: This popular deal is still available. \n \nAnker EufyHome via Amazon has *eufy Security C31 Indoor/Outdoor Color Night Vision Camera* (various colors) on sale for *$37.99*. *Shipping is free*...",
-      "link": "https://slickdeals.net/f/20350443-eufy-security-c31-indoor-outdoor-camera-spotlight-free-purecolor-vision-37-99-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "id": "Slickdeals-538245",
+      "title": "77\" LG OLED evo C6 4K 120Hz Smart TV (2026) $1710 + Free S&H",
+      "description": "Amazon [amazon.com] has *77\" LG OLED evo C6 4K 120Hz/165Hz VRR Smart TV (2026, OLED77C6HUP)* for *$1702.22*. >* Now $1710.40*   *Shipping is free*.",
+      "link": "https://slickdeals.net/f/20434233-77-lg-oled-evo-c6-4k-120hz-165hz-vrr-smart-tv-2026-oled77c6hup-1702-22-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "source": "Slickdeals",
       "retailer": "Amazon",
       "category": "Electronics & Tech",
       "discount": null,
-      "date_iso": "2026-11-29T17:16:00+00:00",
-      "date_display": "Nov 29, 05:16 PM"
+      "date_iso": "2026-11-30T00:16:27+00:00",
+      "date_display": "Nov 30, 12:16 AM"
     },
     {
-      "id": "Slickdeals-856962",
-      "title": "Pixel Panda Water-Resistant Touchscreen Friendly Thermal Winter Gloves (Large) $6,95",
-      "description": "Amazon has the *Pixel Panda Winter Warm Gloves for Men & Women (Black)* for *$6.92* after the Black Friday deal price + Promo Code S5TDVDNN (was $12.99) = *47% off*. Lowest price tracked for these...",
-      "link": "https://slickdeals.net/f/20406051-pixel-panda-water-resistant-touchscreen-friendly-thermal-winter-gloves-large-6-95?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "id": "Slickdeals-252480",
+      "title": "Refurb: VITURE Luma Ultra XR Glasses $256 + Free S&H",
+      "description": "VITURE US via eBay [ebay.com] has *(Certified Refurbished) VITURE Luma Ultra XR Glasses w/ 152\" 120Hz 1200p Display & 52\u00b0 FOV * on sale for $320 - 20% off when you apply promo code CYBERFINDS20 at...",
+      "link": "https://slickdeals.net/f/20408187-certified-refurbished-viture-luma-ultra-xr-glasses-w-152-120hz-1200p-display-52-fov-256-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "source": "Slickdeals",
-      "retailer": "Amazon",
-      "category": "Tools & Hardware",
-      "discount": 47,
-      "date_iso": "2026-11-29T16:57:30+00:00",
-      "date_display": "Nov 29, 04:57 PM"
+      "retailer": "Various",
+      "category": "Home & Garden",
+      "discount": 20,
+      "date_iso": "2026-11-30T00:11:16+00:00",
+      "date_display": "Nov 30, 12:11 AM"
     },
     {
-      "id": "Slickdeals-665442",
-      "title": "8' Werner Fiberglass Step Ladder Type I (12' Reach Height & 250-Lb Capacity) $89 + Free Pickup",
-      "description": "Lowe's [lowes.com] has *Werner FS108CZ 8' Fiberglass Type I 250-Lb Step Ladder (12' Reach)* on sale for *$89 *with free store pickup. \n \n*Compiled From Merchant's Product Page:*[LIST][*]*Specs:* \n*...",
-      "link": "https://slickdeals.net/f/20422836-werner-8-fiberglass-type-i-250-lb-step-ladder-12-reach-89-at-lowe-s-w-free-store-pickup?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "id": "Slickdeals-156247",
+      "title": "27\" MSI PRO MAX 271QPX14G 1440p 144Hz QD-OLED Monitor $238 or less + Free S&H",
+      "description": "Newegg via AliExpress [aliexpress.us] has *27\" MSI PRO MAX 271QPX14G QHD 1440P 144Hz OLED Monitor* on sale for $306 - $40 off when you apply promo code USD1140 at checkout - $20 off when you use...",
+      "link": "https://slickdeals.net/f/20238762-27-msi-pro-max-271qpx14g-1440p-144hz-qd-oled-monitor-246-or-less-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "retailer": "Various",
+      "category": "Electronics & Tech",
+      "discount": 40,
+      "date_iso": "2026-11-30T00:01:20+00:00",
+      "date_display": "Nov 30, 12:01 AM"
+    },
+    {
+      "id": "Slickdeals-537125",
+      "title": "Bosch 300 Series 24\" Front Control PrecisionWash / PureDry Built-In Dishwasher $499 + Free Pickup & More",
+      "description": "Bosch 300 Series 24-in Dishwasher(Stainless Steel) w/ Third Rack, PrecisionWash & PureDry: Front Control $499, Top Control $699 @Lowes \n \nMust log in to your Lowe's account. Offer is applied in cart..",
+      "link": "https://slickdeals.net/f/20401413-bosch-300-series-24-in-dishwasher-stainless-steel-w-third-rack-precisionwash-puredry-front-control-499-top-control-699-lowes?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "source": "Slickdeals",
       "retailer": "Lowe",
       "category": "Tools & Hardware",
       "discount": null,
-      "date_iso": "2026-11-29T16:28:54+00:00",
-      "date_display": "Nov 29, 04:28 PM"
+      "date_iso": "2026-11-29T23:57:42+00:00",
+      "date_display": "Nov 29, 11:57 PM"
     },
     {
-      "id": "Slickdeals-866374",
-      "title": "Apple MacBook Air 13.6\" Laptop (2026): M5 10-Core Chip, 16GB RAM, 512GB SSD $999 + Free S&H",
-      "description": "Amazon.com: Apple 2026 MacBook Air 13-inch Laptop with M5 chip: Built for AI, 13.6-inch Liquid Retina Display, 16GB Unified Memory, 512GB SSD, 12MP Center Stage Camera, Touch ID, Wi-Fi 7; Starlight :.",
-      "link": "https://slickdeals.net/f/20401377-apple-macbook-air-13-6-laptop-2026-m5-10-core-chip-16gb-ram-512gb-ssd-999-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "id": "Slickdeals-222934",
+      "title": "15.3\" Apple MacBook Air (2026): M5 10-Core Chip, 16GB RAM, 512GB SSD $1199 + Free S&H",
+      "description": "Apple Macbook Air 15.3\" M5 Laptop: 16GB RAM/512GB SSD $1199 @Best buy \n \nAvailable in All Colors: \n[LIST][*]Midnight [bestbuy.com][*]Silver [bestbuy.com][*]Sky Blue [bestbuy.com]",
+      "link": "https://slickdeals.net/f/20408136-apple-macbook-air-15-3-m5-laptop-16gb-ram-512gb-ssd-1199-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "source": "Slickdeals",
-      "retailer": "Amazon",
+      "retailer": "Best Buy",
       "category": "Electronics & Tech",
       "discount": null,
-      "date_iso": "2026-11-29T16:19:58+00:00",
-      "date_display": "Nov 29, 04:19 PM"
+      "date_iso": "2026-11-29T23:45:55+00:00",
+      "date_display": "Nov 29, 11:45 PM"
     },
     {
-      "id": "Slickdeals-154706",
-      "title": "27L The North Face Vault Everyday Laptop Backpack (Various) from $46.55 + Free S&H",
-      "description": "Amazon [amazon.com] has *27L The North Face Vault Everyday Laptop Backpack *(Cedar) for *$48.99*. \n*Shipping is free*. \n \n*** Previous *Frontpage Deal* at *$51* with *41* Deal Score and 3 comments \n..",
-      "link": "https://slickdeals.net/f/20433150-48-99-27l-the-north-face-vault-everyday-laptop-backpack-cedar-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-11-29T16:15:45+00:00",
-      "date_display": "Nov 29, 04:15 PM"
-    },
-    {
-      "id": "Slickdeals-339876",
-      "title": "128GB Apple iPad A16 Chip 11\" Wi-Fi Tablet (Early 2025) $379 + Free S&H",
-      "description": "Silver https://www.amazon.com/gp/product/B0DZ77D5HL \nBlue https://www.amazon.com/gp/product/B0DZ75TN5F \nPink https://www.amazon.com/gp/product/B0DZ7871B8 \nYellow...",
-      "link": "https://slickdeals.net/f/20376492-128gb-apple-ipad-a16-chip-11-wi-fi-tablet-early-2025-379-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-11-29T16:10:11+00:00",
-      "date_display": "Nov 29, 04:10 PM"
-    },
-    {
-      "id": "Slickdeals-375380",
-      "title": "Klein Tools 20-in-1 Multi-Bit Impact Rated Sockets & Screwdriver $20 + Free S&H",
-      "description": "Lowe's [lowes.com] has *Klein Tools 20-in-1 Impact Driver Set w/ Screwdriver Bits & Flip Sockets (32303HD)* on sale for *$19.98*. Select *free store pickup* where available, otherwise shipping is...",
-      "link": "https://slickdeals.net/f/20432037-klein-tools-20-in-1-impact-driver-set-w-screwdriver-bits-flip-sockets-19-98-free-store-pickup-at-lowe-s-or-free-shipping-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "id": "Slickdeals-966183",
+      "title": "36\" Midea 24.5 Cu. Ft. Counter-Depth Side-by-Side Refrigerator w/ Ice Maker $799 + Free Delivery & Installation",
+      "description": "24.5-cu ft 36\" Midea Counter-Depth  Side-by-Side Refrigerator Smart Compatible w/ Ice Maker $799 @Lowes \n \nMust log in to your Lowe's account. Offer is applied in cart....",
+      "link": "https://slickdeals.net/f/20401203-24-5-cu-ft-36-midea-counter-depth-side-by-side-refrigerator-smart-compatible-w-ice-maker-799-lowes?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "source": "Slickdeals",
       "retailer": "Lowe",
       "category": "Tools & Hardware",
       "discount": null,
-      "date_iso": "2026-11-29T15:57:36+00:00",
-      "date_display": "Nov 29, 03:57 PM"
+      "date_iso": "2026-11-29T23:40:22+00:00",
+      "date_display": "Nov 29, 11:40 PM"
     },
     {
-      "id": "DealNews-228449",
+      "id": "DealNews-231617",
+      "title": "B&H Photo Video Cyber Monday Sale: Up to 97% off + free shipping",
+      "description": "B&H Photo Video takes up to 97% off electronics deals during its Cyber Monday sale.\u00a0 Shipping is free.\u00a0 Deal ends November 30th. Shop Now at B&H Photo Video",
+      "link": "https://www.dealnews.com/B-H-Photo-Video-Cyber-Monday-Sale-Up-to-97-off-free-shipping/22447756.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Various",
+      "category": "Electronics & Tech",
+      "discount": 97,
+      "date_iso": "2026-11-29T19:35:11-05:00",
+      "date_display": "Nov 29, 07:35 PM"
+    },
+    {
+      "id": "DealNews-430128",
+      "title": "OCTOBUDDY Classic Silicone Suction Phone Case Adhesive Mount for $10 + free shipping w/ Prime",
+      "description": "This OCTOBUDDY Classic phone mount is 30% off at Amazon, and its $10 price beats its Amazon all-time low of $14. It uses 24 suction cups to hold a phone on mirrors, windows, and other smooth surfaces ",
+      "link": "https://www.dealnews.com/products/Octobuddy/OCTOBUDDY-Classic-Silicone-Suction-Phone-Case-Adhesive-Mount/566131.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 30,
+      "date_iso": "2026-11-29T18:50:53-05:00",
+      "date_display": "Nov 29, 06:50 PM"
+    },
+    {
+      "id": "DealNews-313004",
+      "title": "Energizer Alkaline Power AAA Batteries 32-Pack for $13 w/ Subscribe & Save + free shipping w/ Prime",
+      "description": "The Energizer Alkaline Power AAA 32-pack is $7 off at Amazon with Subscribe & Save. That price is below its Amazon 90-day average of $19. Shipping is free for Prime members. Offer ends November 30.\u00a0 B",
+      "link": "https://www.dealnews.com/products/Energizer/Energizer-Alkaline-Power-AAA-Batteries-32-Pack/566124.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 7,
+      "date_iso": "2026-11-29T18:42:20-05:00",
+      "date_display": "Nov 29, 06:42 PM"
+    },
+    {
+      "id": "DealNews-260114",
+      "title": "Samsung Galaxy Watch 8 40mm Smartwatch (2025) for $199 + free shipping w/ Prime",
+      "description": "At Amazon, the Samsung Galaxy Watch 8 40mm drops to $199, which matches its Amazon all-time low and sits below its 90-day average of $272. We've pictured it in Graphite. Shipping is free. Offer ends N",
+      "link": "https://www.dealnews.com/products/Samsung/Samsung-Galaxy-Watch-8-40-mm-Smartwatch-2025/496955.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": null,
+      "date_iso": "2026-11-29T18:31:48-05:00",
+      "date_display": "Nov 29, 06:31 PM"
+    },
+    {
+      "id": "DealNews-945479",
+      "title": "Best Buy Cyber Monday Soundbar Deals: Up to 50% off + free shipping",
+      "description": "Best Buy discounts a selection of soundbars up to 50% off for its Cyber Monday sale, featuring brands like Sony, Samsung, Bose, Klipsch, Sono, and JBL. We've pictured the Samsung Q-Series HW-Q990F 11.",
+      "link": "https://www.dealnews.com/Best-Buy-Cyber-Monday-Soundbar-Deals-Up-to-50-off-free-shipping/22447514.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Best Buy",
+      "category": "Electronics & Tech",
+      "discount": 50,
+      "date_iso": "2026-11-29T16:33:40-05:00",
+      "date_display": "Nov 29, 04:33 PM"
+    },
+    {
+      "id": "DealNews-153842",
+      "title": "Best Buy Cyber Monday Party Speaker Deals: Up to 53% off + free shipping",
+      "description": "Best Buy takes up to 53% off party speakers during its Cyber Monday sale from brands like JBL, Sony, LG, Klipsch, Marshall, and more.\u00a0 We've pictured the Insignia Wireless Party Speaker for $99.99 ($1",
+      "link": "https://www.dealnews.com/Best-Buy-Cyber-Monday-Party-Speaker-Deals-Up-to-53-off-free-shipping/22447494.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Best Buy",
+      "category": "Electronics & Tech",
+      "discount": 53,
+      "date_iso": "2026-11-29T16:27:11-05:00",
+      "date_display": "Nov 29, 04:27 PM"
+    },
+    {
+      "id": "DealNews-388535",
+      "title": "LG Gallery TV LX7B Mini LED 55\" 4K Smart TV for $600 + free shipping",
+      "description": "Amazon offers the LG Gallery TV LX7B Mini LED 55\" 4K Smart TV for $599.99. That's its best-ever price.\u00a0 Shipping is free. Buy Now at Amazon      Features     55\" 4K Mini LED display   LG Gallery+ offe",
+      "link": "https://www.dealnews.com/products/LG/LG-Gallery-TV-LX7-B-Mini-LED-55-4-K-Smart-TV/566061.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": null,
+      "date_iso": "2026-11-29T16:23:20-05:00",
+      "date_display": "Nov 29, 04:23 PM"
+    },
+    {
+      "id": "DealNews-046271",
+      "title": "Chamberlain myQ Smart Home & Garage Cyber Monday Deals at Amazon: Up to 63% off + free shipping w/ Prime",
+      "description": "Amazon is offering up to 63% off Chamberlain myQ smart home and garage products, from a $14 indoor security camera to a $458 wall mount garage door opener with battery backup. The lineup covers securi",
+      "link": "https://www.dealnews.com/Chamberlain-my-Q-Smart-Home-Garage-Cyber-Monday-Deals-at-Amazon-Up-to-63-off-free-shipping-w-Prime/22447471.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 63,
+      "date_iso": "2026-11-29T16:12:21-05:00",
+      "date_display": "Nov 29, 04:12 PM"
+    },
+    {
+      "id": "DealNews-759554",
+      "title": "GetD AI Smart Glasses for $20 + free shipping w/ Prime",
+      "description": "These AI smart glasses pair with your phone for notifications and audio without needing earbuds, a decent option if you want a low-cost entry point into the category before committing to a pricier pai",
+      "link": "https://www.dealnews.com/Get-D-AI-Smart-Glasses-for-20-free-shipping-w-Prime/22408872.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": null,
+      "date_iso": "2026-11-29T16:08:10-05:00",
+      "date_display": "Nov 29, 04:08 PM"
+    },
+    {
+      "id": "DealNews-441205",
+      "title": "Logitech for Creators Blue Yeti USB Microphone for $70 + free shipping",
+      "description": "This Logitech Blue Yeti USB microphone is 50% off at Amazon and reaches its Amazon all-time low of $70. The four pickup patterns let one mic cover solo vocals, interviews, and group recordings. Shippi",
+      "link": "https://www.dealnews.com/products/Logitech/Logitech-for-Creators-Blue-Yeti-USB-Microphone/367091.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 50,
+      "date_iso": "2026-11-29T16:03:31-05:00",
+      "date_display": "Nov 29, 04:03 PM"
+    },
+    {
+      "id": "DealNews Tools-222028",
+      "title": "Launch CRP123 Advanced OBD2 Diagnostic Scanner for $159 + free shipping",
+      "description": "Diagnosing check-engine lights yourself instead of paying a shop for a diagnostic fee makes sense if you own multiple vehicles or just like knowing what's wrong before you fix it, and this scanner rea",
+      "link": "https://www.dealnews.com/Launch-CRP123-Advanced-OBD2-Diagnostic-Scanner-for-159-free-shipping/22425009.html?iref=rss-c238",
+      "source": "DealNews Tools",
+      "retailer": "Amazon",
+      "category": "Home & Garden",
+      "discount": null,
+      "date_iso": "2026-11-29T16:02:29-05:00",
+      "date_display": "Nov 29, 04:02 PM"
+    },
+    {
+      "id": "DealNews-555753",
+      "title": "Best Buy Cyber Monday Anker Deals: Up to 45% off + free shipping",
+      "description": "We've pictured the Anker MagGo Wireless Charging Station for $59.99 ($40 off). My Best Buy members get free shipping on all orders (it's free to join).\u00a0 Deal ends November 30th. Shop Now at Best Buy",
+      "link": "https://www.dealnews.com/Best-Buy-Cyber-Monday-Anker-Deals-Up-to-45-off-free-shipping/22447450.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Best Buy",
+      "category": "Electronics & Tech",
+      "discount": 45,
+      "date_iso": "2026-11-29T15:58:58-05:00",
+      "date_display": "Nov 29, 03:58 PM"
+    },
+    {
+      "id": "DealNews-744201",
+      "title": "Ugreen MagSafe Compatible Magnetic Wireless Charger Pad for $9 + free shipping",
+      "description": "Best Buy offers the Ugreen MagSafe Compatible Magnetic Wireless Charger Pad for $8.99. That's a $21 savings.\u00a0 My Best Buy members get free shipping (it's free to join).\u00a0 Deal ends November 30th. Buy N",
+      "link": "https://www.dealnews.com/products/UGREEN/Ugreen-Mag-Safe-Compatible-Magnetic-Wireless-Charger-Pad/516090.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Best Buy",
+      "category": "Electronics & Tech",
+      "discount": null,
+      "date_iso": "2026-11-29T15:41:25-05:00",
+      "date_display": "Nov 29, 03:41 PM"
+    },
+    {
+      "id": "DealNews Tools-836562",
+      "title": "Launch AIOBD Plus Bidirectional OBD2 Bluetooth Scanner for $35 + free shipping w/ Prime",
+      "description": "This scanner handles bidirectional diagnostics, meaning it can send commands to reset systems and run component tests, not just read codes, which matters if you do your own car repairs beyond basic tr",
+      "link": "https://www.dealnews.com/Launch-AIOBD-Plus-Bidirectional-OBD2-Bluetooth-Scanner-for-35-free-shipping-w-Prime/22424935.html?iref=rss-c238",
+      "source": "DealNews Tools",
+      "retailer": "Amazon",
+      "category": "Home & Garden",
+      "discount": 44,
+      "date_iso": "2026-11-29T15:41:11-05:00",
+      "date_display": "Nov 29, 03:41 PM"
+    },
+    {
+      "id": "DealNews-201107",
+      "title": "Hisense U8 Series 55U8QG 55\" 4K  UHD Smart Google TV for $750 + free shipping",
+      "description": "This Hisense U8 Series 55\" Mini-LED TV is $675 off the regular price at Amazon, and it sits $170 below its 90-day average price there. It combines a native 165Hz panel with up to 5,000 nits of peak br",
+      "link": "https://www.dealnews.com/products/Hisense/Hisense-U8-Series-55-U8-QG-55-4-K-UHD-Smart-Google-TV/566031.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 675,
+      "date_iso": "2026-11-29T15:11:48-05:00",
+      "date_display": "Nov 29, 03:11 PM"
+    },
+    {
+      "id": "DealNews Tools-325811",
+      "title": "Thinkcar Thinkscan 689BT Pro AI Bidirectional Scan Tool for $680 w/ Prime + free shipping",
+      "description": "This scanner supports bidirectional diagnostics, meaning you can actively test components like ABS motors and injectors rather than just reading codes, which matters if you're doing real repair work i",
+      "link": "https://www.dealnews.com/products/Thinkcar/Thinkcar-Thinkscan-689-BT-Pro-AI-Bidirectional-Scan-Tool/557898.html?iref=rss-c238",
+      "source": "DealNews Tools",
+      "retailer": "Amazon",
+      "category": "Home & Garden",
+      "discount": 120,
+      "date_iso": "2026-11-29T14:57:42-05:00",
+      "date_display": "Nov 29, 02:57 PM"
+    },
+    {
+      "id": "DealNews-927835",
+      "title": "Amazon NFL Echo Dot Bundle w/ Limited-Edition NFL Helmet Stand for $76 + free shipping",
+      "description": "These NFL Echo Dot bundles are $64 off at Amazon, and it's available in many team logos. At $76, it beats its previous Amazon all-time low of $80. Shipping is free. Buy Now at Amazon      Features    ",
+      "link": "https://www.dealnews.com/Amazon-NFL-Echo-Dot-Bundle-w-Limited-Edition-NFL-Helmet-Stand-for-76-free-shipping/22447290.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 64,
+      "date_iso": "2026-11-29T13:58:24-05:00",
+      "date_display": "Nov 29, 01:58 PM"
+    },
+    {
+      "id": "DealNews Tools-628318",
+      "title": "AstroAI L7 Portable Tire Inflator for $22 + free shipping w/ Prime",
+      "description": "Amazon has the AstroAI L7 cordless tire inflator at $22, which is below its 90-day Amazon average of $35 and tied as the lowest price we've seen. A full charge can refill up to eight car tires from 30",
+      "link": "https://www.dealnews.com/products/Astro-AI/Astro-AI-L7-Portable-Tire-Inflator/484707.html?iref=rss-c238",
+      "source": "DealNews Tools",
+      "retailer": "Amazon",
+      "category": "Home & Garden",
+      "discount": null,
+      "date_iso": "2026-11-29T13:44:21-05:00",
+      "date_display": "Nov 29, 01:44 PM"
+    },
+    {
+      "id": "DealNews-110788",
+      "title": "Amazon Ember Mini-LED Series 55\" 4K Fire TV for $450 + free shipping",
+      "description": "This Amazon Ember 55\" Mini-LED Fire TV drops to $450, matching its Amazon all-time low and landing well below its 90-day average of $667. The 4K QLED panel has 512 dimming zones, and the 144Hz gaming ",
+      "link": "https://www.dealnews.com/products/Amazon/Amazon-Ember-Mini-LED-Series-55-4-K-Fire-TV/566008.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": null,
+      "date_iso": "2026-11-29T13:40:17-05:00",
+      "date_display": "Nov 29, 01:40 PM"
+    },
+    {
+      "id": "DealNews-588981",
       "title": "JrTrack Pro Kids 4G LTE Smart Watch for $90 + free shipping",
       "description": "The JrTrack Pro Kids Smart Watch is $90 off at Amazon and matches its Amazon all-time low of $90, versus a 90-day average of $162. Parents manage approved contacts and location through the Cosmo app, ",
       "link": "https://www.dealnews.com/Jr-Track-Pro-Kids-4-G-LTE-Smart-Watch-for-90-free-shipping/22447187.html?iref=rss-c142",
@@ -195,7 +363,7 @@
       "date_display": "Nov 29, 12:44 PM"
     },
     {
-      "id": "DealNews-531405",
+      "id": "DealNews-825595",
       "title": "HyperX Cloud Stinger 3 Wired Gaming Headset for $30 + free shipping w/ Prime",
       "description": "Amazon has the HyperX Cloud Stinger 3 gaming headset at $20 off, which hits its Amazon all-time low of $30 and sits below its 90-day average of $44. It uses a wired 3.5mm connection that works with PC",
       "link": "https://www.dealnews.com/products/Hyper-X/Hyper-X-Cloud-Stinger-3-Wired-Gaming-Headset/522632.html?iref=rss-c142",
@@ -207,7 +375,7 @@
       "date_display": "Nov 29, 12:38 PM"
     },
     {
-      "id": "DealNews-864664",
+      "id": "DealNews-679688",
       "title": "eufy eufyCam C37 2K Solar Wireless Outdoor Security Camera 4-Cam Kit for $237 + free shipping",
       "description": "This eufy Security eufyCam C37 4-camera kit at $237 is $213 off the list price at Amazon once the on-page coupon is clipped. That's a new all-time low at Amazon. Footage is stored locally on the HomeB",
       "link": "https://www.dealnews.com/products/eufy/eufy-Security-eufy-Cam-C37-2-K-Solar-Wireless-Outdoor-Security-Camera/535818.html?iref=rss-c142",
@@ -219,7 +387,7 @@
       "date_display": "Nov 29, 12:21 PM"
     },
     {
-      "id": "DealNews-219011",
+      "id": "DealNews-587299",
       "title": "JBL Tune Flex True Wireless Noise Cancelling Earbuds for $45 + free shipping",
       "description": "At Amazon, these JBL Tune Flex earbuds are $55 off. The $45 price is $19 below their 90-day Amazon average of $64. Battery life runs up to 32 hours with the charging case, and a 10-minute charge adds ",
       "link": "https://www.dealnews.com/JBL-Tune-Flex-True-Wireless-Noise-Cancelling-Earbuds-for-45-free-shipping/22447107.html?iref=rss-c142",
@@ -231,7 +399,19 @@
       "date_display": "Nov 29, 11:54 AM"
     },
     {
-      "id": "DealNews-982569",
+      "id": "DealNews Tools-184184",
+      "title": "Mucar 892BT Pro OBD2 Scanner for $684 + free shipping",
+      "description": "Serious DIY mechanics and small shop owners get real value here, since the 892BT Pro supports bi-directional controls and ECU coding that basic code readers can't touch, at $684, which is $116 off the",
+      "link": "https://www.dealnews.com/products/Mucar/Mucar-892-BT-Pro-OBD2-Scanner/561415.html?iref=rss-c238",
+      "source": "DealNews Tools",
+      "retailer": "Amazon",
+      "category": "Home & Garden",
+      "discount": 116,
+      "date_iso": "2026-11-29T11:47:25-05:00",
+      "date_display": "Nov 29, 11:47 AM"
+    },
+    {
+      "id": "DealNews-328180",
       "title": "JLab Go Air Pop+ Tones Dual Connect Bluetooth Earbuds for $17 + free shipping w/ Prime",
       "description": "JLab Go Air Pop+ Tones earbuds reach an Amazon all-time low of $17 and fall $7 below the 90-day average of $24. The earbuds work together or one at a time without re-pairing, and the charging case add",
       "link": "https://www.dealnews.com/JLab-Go-Air-Pop-Tones-Dual-Connect-Bluetooth-Earbuds-for-17-free-shipping-w-Prime/22447099.html?iref=rss-c142",
@@ -243,7 +423,7 @@
       "date_display": "Nov 29, 11:46 AM"
     },
     {
-      "id": "DealNews-039284",
+      "id": "DealNews-480855",
       "title": "Marshall Acton III Bluetooth Home Speaker for $170 + free shipping",
       "description": "This Marshall Acton III Bluetooth speaker is $130 off at Amazon. The current price is below its Amazon 90-day average of $242 and the lowest price we could find. It connects over Bluetooth or an auxil",
       "link": "https://www.dealnews.com/Marshall-Acton-III-Bluetooth-Home-Speaker-for-170-free-shipping/22447087.html?iref=rss-c142",
@@ -255,7 +435,7 @@
       "date_display": "Nov 29, 11:44 AM"
     },
     {
-      "id": "DealNews-438485",
+      "id": "DealNews-728825",
       "title": "Hisense U6 Pro Series 75U6SF Pro 75\" 4K Smart Fire TV for $700 + free shipping",
       "description": "This Hisense 75\" U6 Pro Mini-LED TV is $700 off at Amazon and matches its Amazon all-time low of $700. The panel runs at a native 144Hz and supports AMD FreeSync Premium Pro, and it also has a built-i",
       "link": "https://www.dealnews.com/products/Hisense/Hisense-U6-Pro-Series-75-U6-SF-Pro-75-4-K-Smart-Fire-TV/565941.html?iref=rss-c142",
@@ -267,7 +447,7 @@
       "date_display": "Nov 29, 11:29 AM"
     },
     {
-      "id": "DealNews-834711",
+      "id": "DealNews-259304",
       "title": "Belkin 45W USB-C Compact Wall Charger for $13 + free shipping w/ $35",
       "description": "Ending today at Walmart, the Belkin 45W USB-C Compact Wall Charger is $12.99. That's $7 cheaper than Amazon's price. It charges phones, tablets, & MacBooks, & Belkin lists a 0 to 50% charge on an iPho",
       "link": "https://www.dealnews.com/Belkin-45-W-USB-C-Compact-Wall-Charger-for-13-free-shipping-w-35/22447062.html?iref=rss-c142",
@@ -279,7 +459,7 @@
       "date_display": "Nov 29, 11:24 AM"
     },
     {
-      "id": "DealNews-963532",
+      "id": "DealNews-778450",
       "title": "Amazon Fire TV Stick 4K Plus (2025) for $30 + free shipping w/ Prime",
       "description": "At Amazon, this Fire TV Stick 4K Plus is $40 off and the lowest price we could find. The price is also below its 90-day average of $49 on Amazon. Wi-Fi 6 is an upgrade over the Wi-Fi 5 in the previous",
       "link": "https://www.dealnews.com/products/Amazon/Amazon-Fire-TV-Stick-4-K-Plus-2025/495874.html?iref=rss-c142",
@@ -291,7 +471,7 @@
       "date_display": "Nov 29, 11:21 AM"
     },
     {
-      "id": "DealNews-117484",
+      "id": "DealNews-855661",
       "title": "Open-Box Apple MagSafe Battery Pack for $17 + free shipping",
       "description": "With promo code \"VIPNOVTAKE8\", this open-box Apple iPhone Air MagSafe Battery drops to $17.48 at eBay. That's an amazing price, $42 less than our mention of a new model from two weeks ago. You'd pay $",
       "link": "https://www.dealnews.com/products/Apple/Apple-Mag-Safe-Battery-Pack/502351.html?iref=rss-c142",
@@ -303,7 +483,7 @@
       "date_display": "Nov 29, 11:16 AM"
     },
     {
-      "id": "DealNews-087575",
+      "id": "DealNews-318581",
       "title": "Walmart Resold Flash Deals: Up to 65% off + free shipping w/ $35",
       "description": "This batch of flash deals were recently added to Walmart's Resold section, and it features a better selection than usual thanks to it being the Black Friday season. It includes TVs, Apple iPads and iP",
       "link": "https://www.dealnews.com/Walmart-Resold-Flash-Deals-Up-to-65-off-free-shipping-w-35/22447043.html?iref=rss-c142",
@@ -315,31 +495,7 @@
       "date_display": "Nov 29, 11:06 AM"
     },
     {
-      "id": "DealNews-406954",
-      "title": "Walmart Top 100 Black Friday Tech Deals: Up to 88% off + free shipping w/ $35",
-      "description": "Walmart's Black Friday Top 100 Tech Deals include TVs, laptops, tablets, headphones, smartwatches, and gaming gear. A 65\" Hisense 4K Roku TV is $228, down from $398, and a 43\" onn Full HD Smart TV is ",
-      "link": "https://www.dealnews.com/Walmart-Top-100-Black-Friday-Tech-Deals-Up-to-88-off-free-shipping-w-35/22424147.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Walmart",
-      "category": "Electronics & Tech",
-      "discount": 88,
-      "date_iso": "2026-11-29T11:02:43-05:00",
-      "date_display": "Nov 29, 11:02 AM"
-    },
-    {
-      "id": "DealNews-849367",
-      "title": "Walmart Black Friday TV Deals: Up to 55% off + free shipping",
-      "description": "Walmart's Black Friday TV deals cover Samsung, VIZIO, Hisense, TCL, and onn models, with discounts of up to 55%. Shipping is free. Pictured is the Hisense H5R1 Series 65\" 4K UHD HDR Smart Roku TV (202",
-      "link": "https://www.dealnews.com/Walmart-Black-Friday-TV-Deals-Up-to-55-off-free-shipping/22430465.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Walmart",
-      "category": "Electronics & Tech",
-      "discount": 55,
-      "date_iso": "2026-11-29T11:02:00-05:00",
-      "date_display": "Nov 29, 11:02 AM"
-    },
-    {
-      "id": "DealNews-429123",
+      "id": "DealNews-810911",
       "title": "Sony Bravia 6 K-83A60 83\" 4K Google Smart TV for $2,398 + free shipping",
       "description": "This Sony Bravia 6 OLED TV\u00a0 at $2,398 is $1,602 off at Amazon. This price of $2,398 is its Amazon all-time low. The 83\" OLED screen supports 4K at 120Hz, and all four HDMI ports include HDMI 2.1 gamin",
       "link": "https://www.dealnews.com/products/Sony-Electronics/Sony-Bravia-6-K-83-A60-83-4-K-Google-Smart-TV/565927.html?iref=rss-c142",
@@ -351,7 +507,7 @@
       "date_display": "Nov 29, 10:51 AM"
     },
     {
-      "id": "DealNews-177855",
+      "id": "DealNews-086394",
       "title": "Fitbit Inspire 3 Health & Fitness Tracker for $69 + free shipping",
       "description": "The Google Fitbit Inspire 3 is $31 off at Amazon, and the $69 price sits below its 90-day Amazon average of $84. The tracker lasts up to 10 days per charge and includes both small and large bands. Shi",
       "link": "https://www.dealnews.com/products/Fitbit/Fitbit-Inspire-3-Health-Fitness-Tracker/463248.html?iref=rss-c142",
@@ -363,7 +519,7 @@
       "date_display": "Nov 29, 10:48 AM"
     },
     {
-      "id": "DealNews-892645",
+      "id": "DealNews-810702",
       "title": "Vintage M49 Bluetooth Record Player Turntable w/ Built-in Speakers for $40 + free shipping",
       "description": "Amazon has the Cotsoco Vintage M49 record player at $39.99, which is $20 off list and the lowest price we could find. It plays 7\", 10\", and 12\" records at three speeds and also streams from a phone ov",
       "link": "https://www.dealnews.com/Vintage-M49-Bluetooth-Record-Player-Turntable-w-Built-in-Speakers-for-40-free-shipping/22447003.html?iref=rss-c142",
@@ -375,7 +531,7 @@
       "date_display": "Nov 29, 10:45 AM"
     },
     {
-      "id": "DealNews-960875",
+      "id": "DealNews-235356",
       "title": "HyperX FlipCast USB Dynamic Microphone for $152 + free shipping",
       "description": "At $152, this HyperX FlipCast microphone matches its Amazon all-time low and sits below its 90-day average of $185. It connects by USB-C for plug-and-play use or XLR for mixers and studio setups, and ",
       "link": "https://www.dealnews.com/products/Hyper-X/Hyper-X-Flip-Cast-USB-Dynamic-Microphone/516410.html?iref=rss-c142",
@@ -387,7 +543,7 @@
       "date_display": "Nov 29, 10:43 AM"
     },
     {
-      "id": "DealNews-793136",
+      "id": "DealNews-469242",
       "title": "Life360 Tile Bluetooth Tracker 4-Pack for $40 + free shipping",
       "description": "Amazon has this Life360 Tile 4-pack at $40, which is 50% off and matches its Amazon all-time low of $40. The 90-day average on Amazon is $71. Each tracker rings at 100 dB and has a 350-foot Bluetooth ",
       "link": "https://www.dealnews.com/products/Life360/Life360-Tile-Bluetooth-Tracker-4-Pack/560036.html?iref=rss-c142",
@@ -399,7 +555,7 @@
       "date_display": "Nov 29, 10:41 AM"
     },
     {
-      "id": "DealNews-253783",
+      "id": "DealNews-875404",
       "title": "Anker SOLIX S2000 2,010Wh Portable Power Station for $650 + free shipping",
       "description": "The Anker SOLIX S2000 at $650 is $549 off the regular price at Amazon, and its 90-day average there is $779. The 2,010Wh battery supports 1,500W of continuous output and 3,000W peak output. It weighs ",
       "link": "https://www.dealnews.com/products/Anker/Anker-SOLIX-S2000-2-010-Wh-Portable-Power-Station/501530.html?iref=rss-c142",
@@ -411,7 +567,7 @@
       "date_display": "Nov 29, 10:39 AM"
     },
     {
-      "id": "DealNews-268373",
+      "id": "DealNews-929913",
       "title": "EF Ecoflow Rapid 65W GaN USB-C Charger w/ Cable for $17 + free shipping w/ Prime",
       "description": "This EF Ecoflow 65W USB-C charger is 43% off at Amazon and matches its Amazon all-time low of $17. The price is also $8 below its 90-day average of $25. A USB-C cable is included. Shipping is free for",
       "link": "https://www.dealnews.com/EF-Ecoflow-Rapid-65-W-Ga-N-USB-C-Charger-w-Cable-for-17-free-shipping-w-Prime/22446994.html?iref=rss-c142",
@@ -423,7 +579,31 @@
       "date_display": "Nov 29, 10:33 AM"
     },
     {
-      "id": "DealNews-091995",
+      "id": "DealNews Tools-695616",
+      "title": "Amazon Autos Cyber Monday Deal for $1,500 Amazon gift card w/ Prime",
+      "description": "At participating locations, Prime members can get a $1,500 Amazon gift card if you purchase or lease a car through Amazon Autos. This program currently has Hyundai cars available, and you can buy or l",
+      "link": "https://www.dealnews.com/Amazon-Autos-Cyber-Monday-Deal-for-1-500-Amazon-gift-card-w-Prime/22446991.html?iref=rss-c238",
+      "source": "DealNews Tools",
+      "retailer": "Amazon",
+      "category": "Home & Garden",
+      "discount": null,
+      "date_iso": "2026-11-29T10:31:43-05:00",
+      "date_display": "Nov 29, 10:31 AM"
+    },
+    {
+      "id": "DealNews Tools-079240",
+      "title": "Amazon Cyber Monday Automotive Deals: Up to 70% off + free shipping w/ Prime",
+      "description": "Amazon's Cyber Monday Deals include a run of car emergency gear, mainly portable jump starters and tire inflators. NOCO jump starters run from the Boost Plus GB40 at $80 up to the Boost X GBX155 at $2",
+      "link": "https://www.dealnews.com/Amazon-Cyber-Monday-Automotive-Deals-Up-to-70-off-free-shipping-w-Prime/22446970.html?iref=rss-c238",
+      "source": "DealNews Tools",
+      "retailer": "Amazon",
+      "category": "Home & Garden",
+      "discount": 70,
+      "date_iso": "2026-11-29T10:26:50-05:00",
+      "date_display": "Nov 29, 10:26 AM"
+    },
+    {
+      "id": "DealNews-508966",
       "title": "EcoFlow River 260 Gen4 256Wh Portable Power Station for $219 + free shipping",
       "description": "At Amazon, this EcoFlow River 260 Gen4 power station at $219\u00a0 is 45% off. This $219 price reaches its Amazon all-time low and sits well below its 90-day average of $374. It weighs 6.6 lb. and has six ",
       "link": "https://www.dealnews.com/products/Eco-Flow/Eco-Flow-River-260-Gen4-256-Wh-Portable-Power-Station/565907.html?iref=rss-c142",
@@ -435,163 +615,7 @@
       "date_display": "Nov 29, 10:22 AM"
     },
     {
-      "id": "DealNews-380990",
-      "title": "EF EcoFlow 500W Alternator Charger 3-in-1 DC-DC Charger for $189 + free shipping",
-      "description": "This EcoFlow 500W Alternator Charger at $189\u00a0 is $100 off at Amazon and below its 90-day average of $211 on the site. It's also the lowest price it's ever been at Amazon and the best price we could fi",
-      "link": "https://www.dealnews.com/EF-Eco-Flow-500-W-Alternator-Charger-3-in-1-DC-DC-Charger-for-189-free-shipping/22446965.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 100,
-      "date_iso": "2026-11-29T10:20:52-05:00",
-      "date_display": "Nov 29, 10:20 AM"
-    },
-    {
-      "id": "DealNews-758032",
-      "title": "Amazon Fire TV Soundbar 2.0 w/ DTS Virtual for $75 + free shipping",
-      "description": "At Amazon, get the Amazon Fire TV Soundbar 2.0 w/ DTS Virtual for $75. It's the best deal we've seen for this model, outside of open-box units. Shipping is free. Buy Now at Amazon",
-      "link": "https://www.dealnews.com/Amazon-Fire-TV-Soundbar-2-0-w-DTS-Virtual-for-75-free-shipping/22446942.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-11-29T10:14:02-05:00",
-      "date_display": "Nov 29, 10:14 AM"
-    },
-    {
-      "id": "DealNews-067105",
-      "title": "Amazon Resale Cyber Monday Sale: Up to an extra 15% off + free shipping w/ Prime",
-      "description": "Shop a large selection of home items, electronics, and more in Amazon's Resale section and get up to an extra 15% off your order at checkout. Shipping is free for Prime members. The amount of the disc",
-      "link": "https://www.dealnews.com/Amazon-Resale-Cyber-Monday-Sale-Up-to-an-extra-15-off-free-shipping-w-Prime/22446941.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 15,
-      "date_iso": "2026-11-29T10:11:47-05:00",
-      "date_display": "Nov 29, 10:11 AM"
-    },
-    {
-      "id": "DealNews-660444",
-      "title": "Bluetti Portable Power Station Deals at Amazon: Up to 52% off + free shipping w/ Prime",
-      "description": "Amazon's Bluetti Mega Shopping Season covers portable power stations, expansion batteries, and vehicle chargers. The Bluetti Elite 100 mini power station with 1,005Wh of capacity is $380, while the la",
-      "link": "https://www.dealnews.com/Bluetti-Portable-Power-Station-Deals-at-Amazon-Up-to-52-off-free-shipping-w-Prime/22446939.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 52,
-      "date_iso": "2026-11-29T10:07:44-05:00",
-      "date_display": "Nov 29, 10:07 AM"
-    },
-    {
-      "id": "DealNews-958126",
-      "title": "Hisense S7 CanvasTV 65S7SG 65\" 4K HDR QLED UHD Smart TV for $898 + free shipping",
-      "description": "This Hisense 65\" S7 CanvasTV at $898 is $1,102 off at Amazon, and the price is below its 90-day Amazon average of $1,141. The teak frame and wall mount come in the box, so no separate purchase is need",
-      "link": "https://www.dealnews.com/products/Hisense/Hisense-S7-Canvas-TV-65-S7-SG-65-4-K-HDR-QLED-UHD-Smart-TV/506947.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-11-29T10:04:15-05:00",
-      "date_display": "Nov 29, 10:04 AM"
-    },
-    {
-      "id": "DealNews-811627",
-      "title": "EcoFlow Trail 200 DC 192Wh Portable Power Station for $89 + free shipping",
-      "description": "This EcoFlow Trail 200 DC power station is 40% off at Amazon. The $89 price is below its Amazon 90-day average of $116 and the lowest price it's ever been. It holds 192Wh and puts out 220W total acros",
-      "link": "https://www.dealnews.com/Eco-Flow-Trail-200-DC-192-Wh-Portable-Power-Station-for-89-free-shipping/22446911.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 40,
-      "date_iso": "2026-11-29T09:48:34-05:00",
-      "date_display": "Nov 29, 09:48 AM"
-    },
-    {
-      "id": "DealNews-203097",
-      "title": "EF EcoFlow Rapid 3-in-1 10,000mAh Portable Charger Power Bank for $25 + free shipping w/ Prime",
-      "description": "At Amazon, this EcoFlow Rapid 3-in-1 power bank is $10 off and matches its Amazon all-time low of $25. The built-in USB-C cable and foldable wall plug mean no separate charger or cable is needed. Ship",
-      "link": "https://www.dealnews.com/EF-Eco-Flow-Rapid-3-in-1-10-000-m-Ah-Portable-Charger-Power-Bank-for-25-free-shipping-w-Prime/22446892.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 10,
-      "date_iso": "2026-11-29T09:41:07-05:00",
-      "date_display": "Nov 29, 09:41 AM"
-    },
-    {
-      "id": "DealNews-319793",
-      "title": "Samsung Half-Price (or Better) Cyber Monday Deals at Best Buy: At least 50% off everything + free shipping",
-      "description": "All the Samsung deals in this Cyber Monday sale section are discounted by at least 50% right now. It includes\u00a0Samsung TVs, soundbars, a monitor, a laptop, and refurbished phones, like the 65\" S84H Ser",
-      "link": "https://www.dealnews.com/Samsung-Half-Price-or-Better-Cyber-Monday-Deals-at-Best-Buy-At-least-50-off-everything-free-shipping/22446886.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Best Buy",
-      "category": "Electronics & Tech",
-      "discount": 50,
-      "date_iso": "2026-11-29T09:32:20-05:00",
-      "date_display": "Nov 29, 09:32 AM"
-    },
-    {
-      "id": "DealNews-329615",
-      "title": "EasyLonger CPAP Battery Cyber Monday Deals at Amazon: Up to 26% off + free shipping w/ Prime",
-      "description": "EASYLONGER's Black Friday & Cyber Monday event at Amazon takes up to 26% off CPAP batteries through November 30. The lineup runs from a TSA-approved battery for one night of travel use up to larger mo",
-      "link": "https://www.dealnews.com/Easy-Longer-CPAP-Battery-Cyber-Monday-Deals-at-Amazon-Up-to-26-off-free-shipping-w-Prime/22446870.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 26,
-      "date_iso": "2026-11-29T09:27:36-05:00",
-      "date_display": "Nov 29, 09:27 AM"
-    },
-    {
-      "id": "DealNews-467580",
-      "title": "EasyLonger ES960 PRO 297.6Wh CPAP Battery Backup for $264 + free shipping",
-      "description": "At Amazon, this EASYLONGER CPAP battery matches its Amazon all-time low of $264. It is FSA/HSA eligible and includes cables for several ResMed and Philips CPAP models plus a carry bag. Runtime varies ",
-      "link": "https://www.dealnews.com/products/Easylonger/Easy-Longer-ES960-PRO-297-6-Wh-CPAP-Battery-Backup/565877.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-11-29T09:23:52-05:00",
-      "date_display": "Nov 29, 09:23 AM"
-    },
-    {
-      "id": "DealNews-231789",
-      "title": "EcoFlow Delta 3000 Gen4 3,072Wh Portable Power Station for $1,299 + free shipping",
-      "description": "At $1,299, this EcoFlow Delta 3000 Gen4 portable power station reaches its Amazon all-time low. It is $400 off the regular price at Amazon and below its 90-day average of $1,536. The page claims it ca",
-      "link": "https://www.dealnews.com/Eco-Flow-Delta-3000-Gen4-3-072-Wh-Portable-Power-Station-for-1-299-free-shipping/22446867.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 400,
-      "date_iso": "2026-11-29T09:19:14-05:00",
-      "date_display": "Nov 29, 09:19 AM"
-    },
-    {
-      "id": "DealNews-017738",
-      "title": "Apple AirPods Max 2 for $399 + free shipping",
-      "description": "At Amazon, get the Apple AirPods Max 2 for $399. That's $20 less than the price we saw two days ago and the best deal we've seen for this model, outside of open-box and refurb units. Shipping is free.",
-      "link": "https://www.dealnews.com/products/Apple/Apple-Air-Pods-Max-2/498076.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-11-29T09:13:45-05:00",
-      "date_display": "Nov 29, 09:13 AM"
-    },
-    {
-      "id": "DealNews-792167",
-      "title": "EF EcoFlow Delta 3 Classic 1024Wh 1800W Portable Power Station for $439 + free shipping",
-      "description": "EcoFlow's Delta 3 Classic power station is $120 off at Amazon, bringing it to $439. That is below its 90-day Amazon average of $502 and the lowest price we could find. The 1,024Wh battery supports 1,8",
-      "link": "https://www.dealnews.com/EF-Eco-Flow-Delta-3-Classic-1024-Wh-1800-W-Portable-Power-Station-for-439-free-shipping/22446855.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 120,
-      "date_iso": "2026-11-29T09:12:48-05:00",
-      "date_display": "Nov 29, 09:12 AM"
-    },
-    {
-      "id": "DealNews-570343",
+      "id": "DealNews-445631",
       "title": "eBay Cyber Monday Promo Code: Extra 20% off + free shipping",
       "description": "At eBay, promo code \"CYBERFINDS20\" takes 20% off eligible items across fashion, electronics, home & garden, and more during Black Friday, up to $500 off with two uses per account. Coupon ends November",
       "link": "https://www.dealnews.com/eBay-Cyber-Monday-Promo-Code-Extra-20-off-free-shipping/22446848.html?iref=rss-c142",
@@ -603,7 +627,7 @@
       "date_display": "Nov 29, 09:02 AM"
     },
     {
-      "id": "DealNews-769961",
+      "id": "DealNews-219999",
       "title": "AliExpress Black Friday Sale: Up to 90% off + extra $3 to $180 off + free shipping",
       "description": "The AliExpress Black Friday Sale has just gone live with discounts of up to 90% off across the store. Plus, we're seeing some of the best promo codes of the year, which stack to cut an extra $3 to $18",
       "link": "https://www.dealnews.com/Ali-Express-Black-Friday-Sale-Up-to-90-off-extra-3-to-180-off-free-shipping/22446847.html?iref=rss-c142",
@@ -615,7 +639,7 @@
       "date_display": "Nov 29, 09:01 AM"
     },
     {
-      "id": "DealNews Tools-217337",
+      "id": "DealNews Tools-487427",
       "title": "Launch X431 CRP919 Expert OBD2 Bi-Directional Scan Tool for $400 + free shipping",
       "description": "This one suits DIYers and independent mechanics who need bi-directional controls for actuator tests, not just basic code reading, and the $400 price is $170 below the $570 list. Apply coupon code \"BJT",
       "link": "https://www.dealnews.com/Launch-X431-CRP919-Expert-OBD2-Bi-Directional-Scan-Tool-for-400-free-shipping/22425007.html?iref=rss-c238",
@@ -627,7 +651,7 @@
       "date_display": "Nov 29, 07:10 AM"
     },
     {
-      "id": "DealNews Tools-013338",
+      "id": "DealNews Tools-330147",
       "title": "NOCO Cyber Monday Deals at Amazon: Up to 42% off + free shipping w/ Prime",
       "description": "Amazon's NOCO Cyber Monday deals cover jump starters, battery chargers, tire inflators, USB-C chargers, and a lithium battery, with discounts up to 42% off. The NOCO Boost GB70 2000A jump starter is $",
       "link": "https://www.dealnews.com/NOCO-Cyber-Monday-Deals-at-Amazon-Up-to-42-off-free-shipping-w-Prime/22446664.html?iref=rss-c238",
@@ -639,19 +663,7 @@
       "date_display": "Nov 29, 05:18 AM"
     },
     {
-      "id": "DealNews Tools-986855",
-      "title": "Launch AIOBD Plus Bidirectional OBD2 Bluetooth Scanner for $35 + free shipping w/ Prime",
-      "description": "This scanner handles bidirectional diagnostics, meaning it can send commands to reset systems and run component tests, not just read codes, which matters if you do your own car repairs beyond basic tr",
-      "link": "https://www.dealnews.com/Launch-AIOBD-Plus-Bidirectional-OBD2-Bluetooth-Scanner-for-35-free-shipping-w-Prime/22424935.html?iref=rss-c238",
-      "source": "DealNews Tools",
-      "retailer": "Amazon",
-      "category": "Home & Garden",
-      "discount": 44,
-      "date_iso": "2026-11-28T16:27:34-05:00",
-      "date_display": "Nov 28, 04:27 PM"
-    },
-    {
-      "id": "DealNews Tools-895870",
+      "id": "DealNews Tools-167943",
       "title": "VIOFO A229 Plus 2K Front & Rear Dual STARVIS 2 HDR Dash Cam for $160 + free shipping",
       "description": "This VIOFO A229 Plus dash cam is $50 off at Amazon, and $160 matches its Amazon all-time low. The price is also below its 90-day Amazon average of $190. Both the front and rear cameras use Sony STARVI",
       "link": "https://www.dealnews.com/VIOFO-A229-Plus-2-K-Front-Rear-Dual-STARVIS-2-HDR-Dash-Cam-for-160-free-shipping/22443966.html?iref=rss-c238",
@@ -663,43 +675,7 @@
       "date_display": "Nov 28, 02:49 PM"
     },
     {
-      "id": "DealNews Tools-009550",
-      "title": "Launch CRP123 Advanced OBD2 Diagnostic Scanner for $159 + free shipping",
-      "description": "Diagnosing check-engine lights yourself instead of paying a shop for a diagnostic fee makes sense if you own multiple vehicles or just like knowing what's wrong before you fix it, and this scanner rea",
-      "link": "https://www.dealnews.com/Launch-CRP123-Advanced-OBD2-Diagnostic-Scanner-for-159-free-shipping/22425009.html?iref=rss-c238",
-      "source": "DealNews Tools",
-      "retailer": "Amazon",
-      "category": "Home & Garden",
-      "discount": null,
-      "date_iso": "2026-11-28T12:30:33-05:00",
-      "date_display": "Nov 28, 12:30 PM"
-    },
-    {
-      "id": "DealNews Tools-305866",
-      "title": "Thinkcar Thinkscan 689BT Pro AI Bidirectional Scan Tool for $680 w/ Prime + free shipping",
-      "description": "This scanner supports bidirectional diagnostics, meaning you can actively test components like ABS motors and injectors rather than just reading codes, which matters if you're doing real repair work i",
-      "link": "https://www.dealnews.com/products/Thinkcar/Thinkcar-Thinkscan-689-BT-Pro-AI-Bidirectional-Scan-Tool/557898.html?iref=rss-c238",
-      "source": "DealNews Tools",
-      "retailer": "Amazon",
-      "category": "Home & Garden",
-      "discount": 120,
-      "date_iso": "2026-11-28T10:44:15-05:00",
-      "date_display": "Nov 28, 10:44 AM"
-    },
-    {
-      "id": "DealNews Tools-395286",
-      "title": "Mucar 892BT Pro OBD2 Scanner for $684 + free shipping",
-      "description": "Serious DIY mechanics and small shop owners get real value here, since the 892BT Pro supports bi-directional controls and ECU coding that basic code readers can't touch, at $684, which is $116 off the",
-      "link": "https://www.dealnews.com/products/Mucar/Mucar-892-BT-Pro-OBD2-Scanner/561415.html?iref=rss-c238",
-      "source": "DealNews Tools",
-      "retailer": "Amazon",
-      "category": "Home & Garden",
-      "discount": 116,
-      "date_iso": "2026-11-28T07:37:53-05:00",
-      "date_display": "Nov 28, 07:37 AM"
-    },
-    {
-      "id": "DealNews Tools-859019",
+      "id": "DealNews Tools-332140",
       "title": "Walmart Black Friday Tire Deals for From $39 + free shipping",
       "description": "Walmart has dropped prices in the tire section as part of its Black Friday sale, with markdowns on Goodyear and Cooper tires, and all-season, all-terrain, and truck/SUV models. Goodyear Reliant All-Se",
       "link": "https://www.dealnews.com/Walmart-Black-Friday-Tire-Deals-for-From-39-free-shipping/22424152.html?iref=rss-c238",
@@ -711,7 +687,19 @@
       "date_display": "Nov 28, 07:08 AM"
     },
     {
-      "id": "DealNews Tools-040477",
+      "id": "DealNews-896499",
+      "title": "eBay Black Friday Promo Code: Extra 20% off + free shipping",
+      "description": "At eBay, promo code \"CYBERFINDS20\" takes 20% off eligible items across fashion, electronics, home & garden, and more during the Cyber Week sale, up to $500 off with two uses per account. The coupon en",
+      "link": "https://www.dealnews.com/eBay-Black-Friday-Promo-Code-Extra-20-off-free-shipping/22443211.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Various",
+      "category": "Electronics & Tech",
+      "discount": 20,
+      "date_iso": "2026-11-28T06:18:04-05:00",
+      "date_display": "Nov 28, 06:18 AM"
+    },
+    {
+      "id": "DealNews Tools-164090",
       "title": "Mucar CDE900 Lite OBD2 Scanner Diagnostic Tool for $90 + free shipping",
       "description": "This scanner suits anyone doing their own diagnostics, with bi-directional control and ECU coding that typically shows up on pricier models, and it's currently $90 off at Amazon. Apply coupon code \"OK",
       "link": "https://www.dealnews.com/products/Mucar/Mucar-CDE900-Lite-OBD2-Scanner-Diagnostic-Tool/536357.html?iref=rss-c238",
@@ -723,7 +711,7 @@
       "date_display": "Nov 28, 03:53 AM"
     },
     {
-      "id": "DealNews Tools-061613",
+      "id": "DealNews Tools-099948",
       "title": "onn Full HD 1080p Dash Cam w/ 2\" LCD Display for $15 + free shipping w/ $35",
       "description": "Walmart offers the onn Full HD 1080p Dash Cam for $15.\u00a0 That's a $10 savings.\u00a0 Choose pickup or spend $35 to avoid the $6.99 shipping charge. Buy Now at Walmart      Features     Records in 1920 x 108",
       "link": "https://www.dealnews.com/onn-Full-HD-1080-p-Dash-Cam-w-2-LCD-Display-for-15-free-shipping-w-35/22438437.html?iref=rss-c238",
@@ -735,7 +723,7 @@
       "date_display": "Nov 27, 06:25 PM"
     },
     {
-      "id": "DealNews Tools-332167",
+      "id": "DealNews Tools-493247",
       "title": "Onn Full HD 1080p Dash Cam for $15 + free shipping w/ $35",
       "description": "As part of Walmart's Black Friday deals, this Onn dash cam drops to $15, down from $25. Shipping adds $6.99 or is free over $35, and in-store pickup may also be available. This deal ends November 29. ",
       "link": "https://www.dealnews.com/Onn-Full-HD-1080-p-Dash-Cam-for-15-free-shipping-w-35/22438084.html?iref=rss-c238",
@@ -747,7 +735,7 @@
       "date_display": "Nov 27, 02:03 PM"
     },
     {
-      "id": "DealNews Tools-831658",
+      "id": "DealNews Tools-576034",
       "title": "NOCO Boost Plus 1000A UltraSafe Car Battery Jump Starter for $50 + free shipping",
       "description": "At Walmart, this NOCO Boost GB40 jump starter drops to $50, the best price we've seen, and $10 below its Amazon all-time low of $60. It has a manual override mode for batteries too drained for the uni",
       "link": "https://www.dealnews.com/products/NOCO/NOCO-Boost-Plus-GB40-1000-A-Ultra-Safe-Car-Battery-Jump-Starter/25433.html?iref=rss-c238",
@@ -759,7 +747,7 @@
       "date_display": "Nov 27, 01:55 PM"
     },
     {
-      "id": "DealNews Tools-983219",
+      "id": "DealNews Tools-390668",
       "title": "Traveller 3-Ton Low-Profile Dual Pump Garage Jack for $100 + pickup in select locations",
       "description": "Tractor Supply's Black Friday doorbuster price on this Traveller 3-Ton Low-Profile Dual Pump Garage Jack is $70 off. The foam-wrapped handle and rubber saddle pad help protect a vehicle's finish. Loca",
       "link": "https://www.dealnews.com/Traveller-3-Ton-Low-Profile-Dual-Pump-Garage-Jack-for-100-pickup-in-select-locations/22437997.html?iref=rss-c238",
@@ -771,7 +759,7 @@
       "date_display": "Nov 27, 01:22 PM"
     },
     {
-      "id": "DealNews Tools-900423",
+      "id": "DealNews Tools-917914",
       "title": "Castrol GTX Full Synthetic 0W-20 Motor Oil 5-Quart Jug for $25 + free shipping",
       "description": "This 5-quart jug of Castrol GTX Full Synthetic 0W-20 motor oil is 15% off at Amazon. The oil is rated for up to 10,000 miles between changes and meets GM dexos1 Gen 3 and two Ford specifications. Ship",
       "link": "https://www.dealnews.com/products/Castrol/Castrol-GTX-Full-Synthetic-0-W-20-Motor-Oil-5-Quart-Jug/470601.html?iref=rss-c238",
@@ -783,7 +771,7 @@
       "date_display": "Nov 27, 11:54 AM"
     },
     {
-      "id": "DealNews Tools-623805",
+      "id": "DealNews Tools-222354",
       "title": "Windshield Wiper Blades 2-Pack for Toyota Tacoma and 4Runner for $11 + free shipping w/ Prime",
       "description": "Worth keeping on hand if your Tacoma or 4Runner's blades are streaking or chattering, since this direct-fit pair takes the guesswork out of sizing, and it's $8.80 off the $20 list price. Apply coupon ",
       "link": "https://www.dealnews.com/Windshield-Wiper-Blades-2-Pack-for-Toyota-Tacoma-and-4-Runner-for-11-free-shipping-w-Prime/22437598.html?iref=rss-c238",
@@ -795,43 +783,19 @@
       "date_display": "Nov 27, 10:28 AM"
     },
     {
-      "id": "DealNews Tools-549133",
-      "title": "Turtle Wax Black Friday Deals at Amazon: Up to 35% off + free shipping w/ Prime",
-      "description": "Amazon is offering Turtle Wax car care products, with the Scratch Repair & Renew car scratch remover starting at $9 and the Hybrid Solutions Ceramic 3-in-1 Car Detailer at $13. The selection covers ce",
-      "link": "https://www.dealnews.com/Turtle-Wax-Black-Friday-Deals-at-Amazon-Up-to-35-off-free-shipping-w-Prime/22437499.html?iref=rss-c238",
-      "source": "DealNews Tools",
-      "retailer": "Amazon",
-      "category": "Home & Garden",
-      "discount": 35,
-      "date_iso": "2026-11-27T09:37:19-05:00",
-      "date_display": "Nov 27, 09:37 AM"
+      "id": "DealNews-176912",
+      "title": "eBay Live Black Friday Doorbuster Deals for Bidding from $1 + free shipping",
+      "description": "eBay Live is running Doorbuster Deal livestreams from Black Friday through Cyber Monday, with sellers like BuyDig, Logitech Brand Outlet, Corsair Direct, and Anker Outlet Store hosting flash deals on ",
+      "link": "https://www.dealnews.com/eBay-Live-Black-Friday-Doorbuster-Deals-for-Bidding-from-1-free-shipping/22437071.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Various",
+      "category": "Electronics & Tech",
+      "discount": 60,
+      "date_iso": "2026-11-27T05:57:51-05:00",
+      "date_display": "Nov 27, 05:57 AM"
     },
     {
-      "id": "DealNews Tools-504044",
-      "title": "AFM DFM Active Fuel Management Disabler for GM V6 and V8 Engines for $24 + free shipping w/ Prime",
-      "description": "This fits GM truck and SUV owners looking to stop the engine from cylinder-deactivation-related lifter tick or rough transitions caused by Active Fuel Management, since it disables the system via the ",
-      "link": "https://www.dealnews.com/AFM-DFM-Active-Fuel-Management-Disabler-for-GM-V6-and-V8-Engines-for-24-free-shipping-w-Prime/22437482.html?iref=rss-c238",
-      "source": "DealNews Tools",
-      "retailer": "Amazon",
-      "category": "Home & Garden",
-      "discount": null,
-      "date_iso": "2026-11-27T09:30:58-05:00",
-      "date_display": "Nov 27, 09:30 AM"
-    },
-    {
-      "id": "DealNews Tools-550949",
-      "title": "Turtle Wax Hybrid Solutions Ceramic Spray Coating 16-oz. 2-Pack for $20 + free shipping w/ Prime",
-      "description": "At Amazon, this Turtle Wax Hybrid Solutions Ceramic Spray Wax 2-pack is 34% off. The pack of two 16-oz. bottles works out to about $10 per bottle. Shipping is free. Buy Now at Amazon      Features    ",
-      "link": "https://www.dealnews.com/products/Turtle-Wax/Turtle-Wax-Hybrid-Solutions-Ceramic-Spray-Coating-16-oz-2-Pack/475441.html?iref=rss-c238",
-      "source": "DealNews Tools",
-      "retailer": "Amazon",
-      "category": "Home & Garden",
-      "discount": 34,
-      "date_iso": "2026-11-27T09:25:34-05:00",
-      "date_display": "Nov 27, 09:25 AM"
-    },
-    {
-      "id": "DealNews-508457",
+      "id": "DealNews-393927",
       "title": "eBay Early Black Friday Sale: Extra 20% off + free shipping",
       "description": "At eBay, promo code \"CYBERFINDS20\" takes 20% off eligible items across fashion, electronics, home & garden, and more during the Cyber Week sale, up to $500 off with two uses per account. Coupon ends N",
       "link": "https://www.dealnews.com/eBay-Early-Black-Friday-Sale-Extra-20-off-free-shipping/22433661.html?iref=rss-c142",
@@ -841,30 +805,6 @@
       "discount": 20,
       "date_iso": "2026-11-26T04:56:52-05:00",
       "date_display": "Nov 26, 04:56 AM"
-    },
-    {
-      "id": "DealNews-153385",
-      "title": "Woot Black Friday Best Sellers: Up to 98% off + free shipping w/ Prime",
-      "description": "This section has all of Woot's best-selling deals of the month, and it's better than ever right now since Black Friday prices and coupons are live across the store. Discounts reach as high as 98%, and",
-      "link": "https://www.dealnews.com/Woot-Black-Friday-Best-Sellers-Up-to-98-off-free-shipping-w-Prime/22430501.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 98,
-      "date_iso": "2026-11-25T04:07:15-05:00",
-      "date_display": "Nov 25, 04:07 AM"
-    },
-    {
-      "id": "DealNews-627013",
-      "title": "VIPOutlet Deals at eBay: Up to 70% off + extra 8% off + free shipping",
-      "description": "Here you'll find a large selection of clearance electronics, home items, watches, and more, discounted up to 70% off. Even better, use promo code \"VIPNOVTAKE8\" to get an extra 8% off. We've pictured t",
-      "link": "https://www.dealnews.com/VIPOutlet-Deals-at-eBay-Up-to-70-off-extra-8-off-free-shipping/22427876.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Various",
-      "category": "Electronics & Tech",
-      "discount": 70,
-      "date_iso": "2026-11-24T08:35:11-05:00",
-      "date_display": "Nov 24, 08:35 AM"
     }
   ]
 }
