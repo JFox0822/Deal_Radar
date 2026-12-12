@@ -1,93 +1,237 @@
 {
-  "updated": "2026-12-11 20:34 UTC",
-  "count": 62,
+  "updated": "2026-12-12 10:45 UTC",
+  "count": 58,
   "deals": [
     {
-      "id": "Slickdeals-251092",
-      "title": "DeWALT 20V MAX 6.0Ah + 4.0Ah Battery & Charger Starter Kit + Select Bonus Tool $199 + Free S&H",
-      "description": "Home Depot has the DeWalt 20V MAX 6.0Ah + 4.0Ah battery and charger starter kit (DCB246C) for $199 with a free tool of your choice. Pick from 14 free items on the product page via 'Shop This Offer',..",
-      "link": "https://slickdeals.net/f/20504463-dewalt-20v-max-6-0ah-4-0ah-battery-charger-starter-kit-dcb246c-free-tool-up-to-249-value-199-at-home-depot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "id": "Slickdeals-524255",
+      "title": "GOOLOO A3 12V 3000A Portable Jump Starter & Air Compressor (Yellow) $40 + Free S&H",
+      "description": "GOOLOO via Amazon has *GOOLOO A3 12V 3000A Portable Jump Starter & Air Compressor* (A3-Yellow) on sale for $79.99 - $40 off when you apply promo code 50PCTOFFA3 at checkout = *$39.99.* *Shipping is...",
+      "link": "https://slickdeals.net/f/20515140-gooloo-a3-12v-3000a-portable-jump-starter-air-compressor-yellow-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "source": "Slickdeals",
-      "retailer": "Home Depot",
+      "retailer": "Amazon",
       "category": "Tools & Hardware",
-      "discount": null,
-      "date_iso": "2026-12-11T20:03:37+00:00",
-      "date_display": "Dec 11, 08:03 PM"
+      "discount": 40,
+      "date_iso": "2026-12-12T10:31:25+00:00",
+      "date_display": "Dec 12, 10:31 AM"
     },
     {
-      "id": "Slickdeals-262613",
-      "title": "Sony WH-1000XM4C Wireless Noise Cancelling Headphones (M4 2nd Gen) $178 + Free S&H",
-      "description": "Best Buy has the Sony - WH-1000XM4C Wireless Noise Cancelling Headphones (M4 2nd Gen) at $178 \n \nIf you have Costco and Ubereat membership, you can buy Ubereat giftcard for 20% off to make it...",
-      "link": "https://slickdeals.net/f/20509968-sony-wh-1000xm4c-wireless-noise-cancelling-headphones-m4-2nd-gen?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "id": "Slickdeals-048572",
+      "title": "Beats Pill x Kim Kardashian Wireless Bluetooth Speaker (Light Gray) $50 + Free S&H w/ Prime",
+      "description": "Woot! has *Beats Pill x Kim Kardashian Wireless Bluetooth Speaker* (Light Gray) for *$49.99*. *Shipping is free* for Amazon Prime Members (must log in with your Amazon account and select a shipping...",
+      "link": "https://slickdeals.net/f/20520243-beats-pill-x-kim-kardashian-wireless-bluetooth-speaker-and-portable-charger-via-usb-c-light-gray-49-99-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "source": "Slickdeals",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": null,
+      "date_iso": "2026-12-12T09:43:51+00:00",
+      "date_display": "Dec 12, 09:43 AM"
+    },
+    {
+      "id": "Slickdeals-334297",
+      "title": "adidas Men's Ultimashow 2.0 Shoes (Various) $28 + Free S&H",
+      "description": "On sale for $56 - extra 50% off with promo code: *DEC50*. Free shipping with promo code: *FSVIP*.[list][*]core black / carbon / core black [simon.com][*]legend ink / dark blue / cloud white...",
+      "link": "https://slickdeals.net/f/20471730-adidas-men-s-ultimashow-2-0-shoes-various-28-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "retailer": "Various",
+      "category": "Sporting Goods",
+      "discount": 50,
+      "date_iso": "2026-12-12T08:06:45+00:00",
+      "date_display": "Dec 12, 08:06 AM"
+    },
+    {
+      "id": "Slickdeals-371562",
+      "title": "Fanttik Pix 3 Master Cordless Detail Pen Sander w/ 9 Sanding Heads & 6 Grits $56 + Free S&H",
+      "description": "Fanttik Innovation Direct via Amazon [amazon.com] has *Fanttik Pix 3 Master Cordless Detail Pen Sander w/ 9 Sanding Heads & 6 Grits* on sale for $59.99 - $4 off when you apply promo code NBW25WHH at..",
+      "link": "https://slickdeals.net/f/20505207-fanttik-pix-3-master-cordless-detail-pen-sander-w-9-sanding-heads-6-grits-55-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "retailer": "Amazon",
+      "category": "Tools & Hardware",
+      "discount": 4,
+      "date_iso": "2026-12-12T07:18:36+00:00",
+      "date_display": "Dec 12, 07:18 AM"
+    },
+    {
+      "id": "Slickdeals-141916",
+      "title": "512GB Samsung P9 microSD Express Memory Card $92.50 + Free S&H",
+      "description": "Amazon [amazon.com] has *Samsung P9 Express 512GB microSDXC Card for Nintendo Switch 2* on sale for *$92.49*. *Shipping is free*. \n \n*Compiled From Merchant's Product...",
+      "link": "https://slickdeals.net/f/20516568-samsung-p9-express-512gb-microsdxc-card-for-nintendo-switch-2-92-49-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": null,
+      "date_iso": "2026-12-12T06:12:54+00:00",
+      "date_display": "Dec 12, 06:12 AM"
+    },
+    {
+      "id": "DealNews-906719",
+      "title": "Best Buy 24 Days of More Daily Deals: New Deals Every Day + free shipping",
+      "description": "Best Buy's 24 Days of More deals refreshes items every day through December 24, and includes big savings on items like TVs, Apple products, toys, laptops, bicycles, and more. Best Buy stores close at ",
+      "link": "https://www.dealnews.com/Best-Buy-24-Days-of-More-Daily-Deals-New-Deals-Every-Day-free-shipping/22465106.html?iref=rss-c142",
+      "source": "DealNews",
       "retailer": "Best Buy",
       "category": "Electronics & Tech",
-      "discount": 20,
-      "date_iso": "2026-12-11T19:55:35+00:00",
-      "date_display": "Dec 11, 07:55 PM"
-    },
-    {
-      "id": "Slickdeals-864742",
-      "title": "Select Home Depot Stores: Ryobi EZClean Power Cleaner Spinning Brush Accessory $2.50 (In-Store Only)",
-      "description": "YMMV \n \nSelect Home Depot [homedepot.com] locations have the RYOBI EZClean Power Cleaner Spinning Brush Accessory (RY3112SB) on clearance from $3. \n \nNote: In-store only (click \"See In-Store...",
-      "link": "https://slickdeals.net/f/20514807-ymmv-ryobi-ezclean-power-cleaner-spinning-brush-accessory-ry3112sb-in-store-only-from-3-home-depot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Home Depot",
-      "category": "Tools & Hardware",
       "discount": null,
-      "date_iso": "2026-12-11T19:10:40+00:00",
-      "date_display": "Dec 11, 07:10 PM"
+      "date_iso": "2026-12-12T05:32:59-05:00",
+      "date_display": "Dec 12, 05:32 AM"
     },
     {
-      "id": "Slickdeals-999837",
-      "title": "Avia Men's O2 Air Trainer Athletic Shoes (Olive) $13",
-      "description": "Walmart [walmart.com] has *Avia Men's O2 Air Trainer Sneakers (Olive)* on sale for *$12.99*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on orders $35+. \n...",
-      "link": "https://slickdeals.net/f/20501610-avia-men-s-o2-air-trainer-sneakers-olive-12-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
+      "id": "DealNews-987239",
+      "title": "Walmart Extended Cyber Monday Deals: Up to 78% off + free shipping w/ $35",
+      "description": "Walmart has extended the discount on over 1,000 items from its Cyber Monday Sale, with discounts still as high as 78% on electronics, home, toys, and kitchen items in this section. For example, a Hype",
+      "link": "https://www.dealnews.com/Walmart-Extended-Cyber-Monday-Deals-Up-to-78-off-free-shipping-w-35/22462002.html?iref=rss-c142",
+      "source": "DealNews",
       "retailer": "Walmart",
-      "category": "Sporting Goods",
-      "discount": null,
-      "date_iso": "2026-12-11T19:01:37+00:00",
-      "date_display": "Dec 11, 07:01 PM"
+      "category": "Electronics & Tech",
+      "discount": 78,
+      "date_iso": "2026-12-12T04:45:51-05:00",
+      "date_display": "Dec 12, 04:45 AM"
     },
     {
-      "id": "Slickdeals-213885",
-      "title": "Bonsenkitchen Handheld Vacuum Sealer w/ 30 Reusable Bags & Detachable Water Tank $20 + Free S&H",
-      "description": "Mrbon US via Amazon [amazon.com] has *Bonsenkitchen Rechargeable Handheld Vacuum Sealer w/ 30 Reusable Bags* on sale for $39.99 - 50% off w/ code F9ADDLNG = *$19.99. Free Shipping w/ Prime or orders..",
-      "link": "https://slickdeals.net/f/20475444-bonsenkitchen-rechargeable-handheld-vacuum-sealer-w-30-reusable-bags-19-99-free-shipping-w-prime-or-orders-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
+      "id": "DealNews-068021",
+      "title": "Walmart Extended Holiday Deals: Up to 62% off + free shipping w/ $35",
+      "description": "Walmart has extended some of their holiday deals across electronics, toys, kitchen gear, and outdoor items, including Apple AirPods Pro 3 at $149, which is $100 off. A VIZIO 50\" 4K QLED smart TV is $1",
+      "link": "https://www.dealnews.com/Walmart-Extended-Holiday-Deals-Up-to-62-off-free-shipping-w-35/22477453.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Walmart",
+      "category": "Electronics & Tech",
+      "discount": 62,
+      "date_iso": "2026-12-12T04:41:39-05:00",
+      "date_display": "Dec 12, 04:41 AM"
+    },
+    {
+      "id": "DealNews-446603",
+      "title": "Garmin Holiday Deals at Amazon: Up to 42% off + free shipping w/ Prime",
+      "description": "Amazon's Garmin holiday sale includes up to $500 off running watches, adventure watches, fitness smartwatches, and golf devices. The Approach R50 golf launch monitor has the largest discount at $500 o",
+      "link": "https://www.dealnews.com/Garmin-Holiday-Deals-at-Amazon-Up-to-42-off-free-shipping-w-Prime/22492914.html?iref=rss-c142",
+      "source": "DealNews",
       "retailer": "Amazon",
-      "category": "Home & Garden",
-      "discount": 50,
-      "date_iso": "2026-12-11T18:56:39+00:00",
-      "date_display": "Dec 11, 06:56 PM"
+      "category": "Electronics & Tech",
+      "discount": 42,
+      "date_iso": "2026-12-12T04:02:07-05:00",
+      "date_display": "Dec 12, 04:02 AM"
     },
     {
-      "id": "Slickdeals-031721",
-      "title": "TCL C2R 1080p TV-Grade 350 ISO Lumens Smart Roku TV Projector (2 Colors) $182.40 + Free S&H",
-      "description": "TCL C2R 1080p Roku TV Smart Projector 350 ISO Lumens with Auto Focus and Keystone $182.39 + Free Shipping \n \nTCL Projector Official-US via Amazon has the TCL C2R smart projector on sale for $182.39...",
-      "link": "https://slickdeals.net/f/20504352-tcl-c2r-1080p-tv-grade-350-iso-lumens-smart-roku-tv-projector-2-colors-182-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
+      "id": "DealNews-240475",
+      "title": "Refurb Apple Outlet at Best Buy: Up to 81% off + free shipping",
+      "description": "Best Buy's refurbished outlet includes a range of graded, refurbished Apple devices, from iPads and iPhones to AirPods and MacBooks. In the iPhone section it includes the iPhone 14, iPhone 15, and iPh",
+      "link": "https://www.dealnews.com/Refurb-Apple-Outlet-at-Best-Buy-Up-to-81-off-free-shipping/22492853.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Best Buy",
+      "category": "Electronics & Tech",
+      "discount": 81,
+      "date_iso": "2026-12-12T03:15:16-05:00",
+      "date_display": "Dec 12, 03:15 AM"
+    },
+    {
+      "id": "DealNews-243751",
+      "title": "Best Buy Holiday Outlet Clearance: Up to 85% off + free shipping",
+      "description": "Best Buy's Outlet is always a great spot to shop for clearance electronics, and now more than ever as holiday discounts have applied across the store. Over 2,200 items have now hit this clearance sect",
+      "link": "https://www.dealnews.com/Best-Buy-Holiday-Outlet-Clearance-Up-to-85-off-free-shipping/22492852.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Best Buy",
+      "category": "Electronics & Tech",
+      "discount": 85,
+      "date_iso": "2026-12-12T03:12:17-05:00",
+      "date_display": "Dec 12, 03:12 AM"
+    },
+    {
+      "id": "DealNews-388985",
+      "title": "Walmart Resold Flash Deals: Up to 65% off + free shipping w/ $35",
+      "description": "This new batch of flash deals were just added to Walmart's Resold section, with price drops as high as 65% on refurbished gear. It includes TVs, Apple iPads and iPhones, Samsung smartphones, laptops, ",
+      "link": "https://www.dealnews.com/Walmart-Resold-Flash-Deals-Up-to-65-off-free-shipping-w-35/22492851.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Walmart",
+      "category": "Electronics & Tech",
+      "discount": 65,
+      "date_iso": "2026-12-12T03:08:32-05:00",
+      "date_display": "Dec 12, 03:08 AM"
+    },
+    {
+      "id": "DealNews-436629",
+      "title": "Meta Ray-Ban Gen 2 Wayfarer Smart AI Glasses for $284 + free shipping",
+      "description": "Amazon has these Meta Ray-Ban Gen 2 Wayfarer smart glasses at $284, down from $379. That price matches the lowest price tracked for them on Amazon. The glasses include a camera and open-ear speakers, ",
+      "link": "https://www.dealnews.com/Meta-Ray-Ban-Gen-2-Wayfarer-Smart-AI-Glasses-for-284-free-shipping/22490173.html?iref=rss-c142",
+      "source": "DealNews",
       "retailer": "Amazon",
       "category": "Electronics & Tech",
       "discount": null,
-      "date_iso": "2026-12-11T18:20:36+00:00",
-      "date_display": "Dec 11, 06:20 PM"
+      "date_iso": "2026-12-11T20:09:36-05:00",
+      "date_display": "Dec 11, 08:09 PM"
     },
     {
-      "id": "Slickdeals-855324",
-      "title": "125-Pc WORKPRO Household Tool Kit w/ 3.6V Rechargeable Screwdriver & Bag $32",
-      "description": "Greatstar USA Direct via Walmart has WORKPRO 125-Piece Household Tool Kit \u2013 3.6V Rechargeable Screwdriver & Home Repair Basic Tool Set with 13-inch Easy Carrying Tools Bag, 125 Pcs for $31.99....",
-      "link": "https://slickdeals.net/f/20500869-31-99-wm-workpro-125-piece-household-tool-kit-3-6v-rechargeable-screwdriver-home-repair-basic-tool-set-with-13-inch-easy-carrying-tools-bag-125-pcs?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Walmart",
-      "category": "Tools & Hardware",
+      "id": "DealNews-589486",
+      "title": "Jomgand K15 2500A Portable Car Battery Jump Starter for $24 + free shipping w/ Prime",
+      "description": "This handles engines up to 8.0L gas or 6.0L diesel without needing another car for a jump. At $24, that's roughly half off the $50 list price. Apply coupon code \"JGK15P2611\" for a savings of $25.97. P",
+      "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
       "discount": null,
-      "date_iso": "2026-12-11T18:11:42+00:00",
-      "date_display": "Dec 11, 06:11 PM"
+      "date_iso": "2026-12-11T17:26:11-05:00",
+      "date_display": "Dec 11, 05:26 PM"
     },
     {
-      "id": "DealNews Tools-695518",
+      "id": "DealNews-841868",
+      "title": "Sony Wireless Noise Cancelling Over-Ear Headphones for $98 + free shipping",
+      "description": "These Sony WH-CH730N headphones are $82 off the regular price at Amazon. The $98 price matches the all-time low tracked for Amazon. Battery life is rated at up to 50 hours with noise cancelling on. Sh",
+      "link": "https://www.dealnews.com/products/Sony-Electronics/Sony-Wireless-Noise-Cancelling-Over-Ear-Headphones/571005.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 82,
+      "date_iso": "2026-12-11T16:55:01-05:00",
+      "date_display": "Dec 11, 04:55 PM"
+    },
+    {
+      "id": "DealNews-225742",
+      "title": "Best Buy Gift-Ready Headphone Deals: Up to 52% off + free shipping",
+      "description": "Best Buy's Gift-Ready Deals on headphones include the pictured Apple AirPods Max 2 at $120 off, and Beats Studio Pro noise cancelling headphones are $100 off. The lineup also covers earbuds from JBL a",
+      "link": "https://www.dealnews.com/Best-Buy-Gift-Ready-Headphone-Deals-Up-to-52-off-free-shipping/22489940.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Best Buy",
+      "category": "Electronics & Tech",
+      "discount": 52,
+      "date_iso": "2026-12-11T16:45:08-05:00",
+      "date_display": "Dec 11, 04:45 PM"
+    },
+    {
+      "id": "DealNews-177843",
+      "title": "LG B6E OLED55B6EUA 55\" 4K Dolby Vision HDR OLED Smart TV for $700 + free shipping",
+      "description": "This LG B6E 55\" OLED 4K TV is $700 off at Best Buy. It has a 120Hz refresh rate, 0.1ms response time, and support for NVIDIA G-Sync and AMD FreeSync Premium. My Best Buy members get free shipping on a",
+      "link": "https://www.dealnews.com/products/LG/LG-B6-E-OLED55-B6-EUA-55-4-K-Dolby-Vision-HDR-OLED-Smart-TV/562947.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Best Buy",
+      "category": "Electronics & Tech",
+      "discount": 700,
+      "date_iso": "2026-12-11T16:40:59-05:00",
+      "date_display": "Dec 11, 04:40 PM"
+    },
+    {
+      "id": "DealNews-294521",
+      "title": "Premium TV Holiday Deals at Best Buy: Up to 57% off + free shipping",
+      "description": "Best Buy's holiday deals on premium TVs run through December 17, with the pictured Samsung 65\" Class S84H OLED 4K Smart TV at $900, down from $2,100. Quantities are limited and rainchecks are not offe",
+      "link": "https://www.dealnews.com/Premium-TV-Holiday-Deals-at-Best-Buy-Up-to-57-off-free-shipping/22489937.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Best Buy",
+      "category": "Electronics & Tech",
+      "discount": 57,
+      "date_iso": "2026-12-11T16:37:33-05:00",
+      "date_display": "Dec 11, 04:37 PM"
+    },
+    {
+      "id": "DealNews-491799",
+      "title": "Best Buy Gift-Ready Deals: Up to 65% off + free shipping",
+      "description": "Best Buy's Gift-Ready Deals span TVs, laptops, headphones, video games, and smart home products, including a Samsung 65\" Class S84H OLED 4K TV at $900, down from $2,100. Select laptops start as low as",
+      "link": "https://www.dealnews.com/Best-Buy-Gift-Ready-Deals-Up-to-65-off-free-shipping/22489901.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Best Buy",
+      "category": "Electronics & Tech",
+      "discount": 65,
+      "date_iso": "2026-12-11T16:02:41-05:00",
+      "date_display": "Dec 11, 04:02 PM"
+    },
+    {
+      "id": "DealNews Tools-313848",
       "title": "Vantrue Nexus N5S 4-Channel Dash Cam Bundle w/ VP03 LTE for $645 + free shipping",
       "description": "At Vantrue, this N5S dash cam bundle costs $355 via coupon code \"NEDASH45\". That's $290 off. Free shipping applies.\u00a0 Buy Now at Vantrue      Features     Four cameras record front, front cabin, rear c",
       "link": "https://www.dealnews.com/Vantrue-Nexus-N5-S-4-Channel-Dash-Cam-Bundle-w-VP03-LTE-for-645-free-shipping/22489817.html?iref=rss-c238",
@@ -99,7 +243,7 @@
       "date_display": "Dec 11, 02:59 PM"
     },
     {
-      "id": "DealNews-233051",
+      "id": "DealNews-832504",
       "title": "DeWalt 2Ah and 4Ah 20V MAX Battery 4-Pack for $149 in cart + free shipping",
       "description": "This DeWalt 20V Max battery 4-pack drops to $149 in the cart for Lowe's members (it's free to sign up). That's $30 less than when we last covered it last month. It includes two 4Ah batteries and two c",
       "link": "https://www.dealnews.com/products/De-Walt/De-Walt-2-Ah-and-4-Ah-20-V-MAX-Battery-4-Pack/150070.html?iref=rss-c142",
@@ -111,7 +255,7 @@
       "date_display": "Dec 11, 02:44 PM"
     },
     {
-      "id": "DealNews-251481",
+      "id": "DealNews-048590",
       "title": "Apple Watch SE 3 40mm GPS Smartwatch for $179 + free shipping",
       "description": "At Walmart, this Apple Watch SE 3 GPS smartwatch drops to $179, down from $249. That's $20 less than other sellers. Walmart also lists up to three months of Apple Fitness+ free with purchase. Shipping",
       "link": "https://www.dealnews.com/Apple-Watch-SE-3-40-mm-GPS-Smartwatch-for-179-free-shipping/22489761.html?iref=rss-c142",
@@ -123,19 +267,19 @@
       "date_display": "Dec 11, 02:07 PM"
     },
     {
-      "id": "DealNews-191335",
-      "title": "140W 4-Port USB-C Fast Charger with 5ft Cable for $34 + free shipping",
-      "description": "To get this deal, clip the coupon on the Amazon product page, then at checkout apply the coupon code below. Charging multiple devices at once without hunting for extra outlets is the main draw here, a",
-      "link": "https://www.dealnews.com/140-W-4-Port-USB-C-Fast-Charger-with-5-ft-Cable-for-34-free-shipping/22462474.html?iref=rss-c142",
+      "id": "DealNews-091051",
+      "title": "5,000mAh Magnetic Power Bank for MagSafe Devices for $12.90 + free shipping w/ Prime",
+      "description": "This 5,000mAh Magnetic Power Bank for MagSafe Devices is $13 via the coupon below. That's a savings of 50%. Apply coupon code \"2XCRV9KJ\". Prime members get free shipping. Buy Now at Amazon      Featur",
+      "link": "https://www.dealnews.com/5-000-m-Ah-Magnetic-Power-Bank-for-Mag-Safe-Devices-for-12-90-free-shipping-w-Prime/22489670.html?iref=rss-c142",
       "source": "DealNews",
       "retailer": "Amazon",
       "category": "Electronics & Tech",
       "discount": null,
-      "date_iso": "2026-12-11T11:42:15-05:00",
-      "date_display": "Dec 11, 11:42 AM"
+      "date_iso": "2026-12-11T12:52:11-05:00",
+      "date_display": "Dec 11, 12:52 PM"
     },
     {
-      "id": "DealNews-670124",
+      "id": "DealNews-044489",
       "title": "Unlocked Samsung Galaxy Z Fold8 Ultra Foldable Smartphone: Up to $875 off w/ trade-in + free shipping",
       "description": "As a Holiday Deal, with a qualifying trade-in, Samsung takes up to $800 off the unlocked Galaxy Z Fold8 Ultra. Plus, promo code \"PAYPAL75\" takes another $75 off when you pay via PayPal. That drops the",
       "link": "https://www.dealnews.com/Unlocked-Samsung-Galaxy-Z-Fold8-Ultra-Foldable-Smartphone-Up-to-875-off-w-trade-in-free-shipping/22489586.html?iref=rss-c142",
@@ -147,7 +291,7 @@
       "date_display": "Dec 11, 11:37 AM"
     },
     {
-      "id": "DealNews-313248",
+      "id": "DealNews-022488",
       "title": "Amazon Basics 20W USB-C Fast Charging Wall Charger for $6 + free shipping w/ Prime",
       "description": "At Amazon, clip the on-page coupon to get this Amazon Basics 20W USB-C Fast Charging Wall Charger for $5.97. It's the best deal we've seen for this charger. Shipping is free for Prime members. Buy Now",
       "link": "https://www.dealnews.com/Amazon-Basics-20-W-USB-C-Fast-Charging-Wall-Charger-for-6-free-shipping-w-Prime/22489570.html?iref=rss-c142",
@@ -159,7 +303,7 @@
       "date_display": "Dec 11, 11:30 AM"
     },
     {
-      "id": "DealNews-360528",
+      "id": "DealNews-728740",
       "title": "Canon EOS R5 Full-Frame Mirrorless Camera Body for $2,399 + free shipping",
       "description": "At Amazon, get the Canon EOS R5 Full-Frame Mirrorless Camera Body for $2,399. It's the best deal we've seen for this model and a low now by $400. Shipping is free. Buy Now at Amazon      Features     ",
       "link": "https://www.dealnews.com/products/Canon-Inc/EOS-R5-Full-Frame-Mirrorless-Camera-Body/461048.html?iref=rss-c142",
@@ -171,19 +315,7 @@
       "date_display": "Dec 11, 11:23 AM"
     },
     {
-      "id": "DealNews-195100",
-      "title": "Kids' Video Walkie Talkies for $14 + free shipping w/ Prime",
-      "description": "Kids who like to play spy or explore the backyard together will get a kick out of seeing each other on screen while they talk, and at $14.18 that's about 47% off the $26.85 list price. Apply coupon co",
-      "link": "https://www.dealnews.com/Kids-Video-Walkie-Talkies-for-14-free-shipping-w-Prime/22465389.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 47,
-      "date_iso": "2026-12-11T11:22:42-05:00",
-      "date_display": "Dec 11, 11:22 AM"
-    },
-    {
-      "id": "DealNews-168520",
+      "id": "DealNews-835050",
       "title": "Ouotoo 3-in-1 Mag-Safe Wireless Charger Stand for Apple Devices for $11 + free shipping",
       "description": "Charge your iPhone, Apple Watch, and AirPods simultaneously while reducing cable clutter on your desk or nightstand.\u00a0Coupon code \"D3WRQUYB\" brings the price down to $10.99, saving you $11 (50%) off it",
       "link": "https://www.dealnews.com/products/Ouotoo/Ouotoo-3-in-1-Mag-Safe-Wireless-Charger-Stand-for-Apple-Devices/570908.html?iref=rss-c142",
@@ -195,7 +327,7 @@
       "date_display": "Dec 11, 11:18 AM"
     },
     {
-      "id": "DealNews-893989",
+      "id": "DealNews-531325",
       "title": "Samsung Galaxy Phone Holiday Sale: Up to $875 off w/ trade in + free shipping",
       "description": "During its Holiday Sale on Galaxy phones, Samsung is offering up to $720 off the Galaxy S26 Ultra with a trade-in, or up to $800 off the Galaxy Z Lip8 or Fold8. Plus, Promo code \"PAYPAL75\" takes an ex",
       "link": "https://www.dealnews.com/Samsung-Galaxy-Phone-Holiday-Sale-Up-to-875-off-w-trade-in-free-shipping/22489547.html?iref=rss-c142",
@@ -207,7 +339,7 @@
       "date_display": "Dec 11, 11:04 AM"
     },
     {
-      "id": "DealNews Tools-238995",
+      "id": "DealNews Tools-684065",
       "title": "SucceBuy Electric Winch w/ 80-Foot Synthetic Rope & Wireless/Wired Remote for $192 + free shipping",
       "description": "With promo code \"USAFF30\", this SucceBuy electric winch is $192, and the lowest price we could find by $93. It's rated for 13,500-lbs. and comes with 80-feet of synthetic rope plus wireless and wired ",
       "link": "https://www.dealnews.com/Succe-Buy-Electric-Winch-w-80-Foot-Synthetic-Rope-Wireless-Wired-Remote-for-192-free-shipping/22489517.html?iref=rss-c238",
@@ -219,19 +351,7 @@
       "date_display": "Dec 11, 09:35 AM"
     },
     {
-      "id": "DealNews-392593",
-      "title": "Samsung Galaxy Watch8 Classic 46mm Smartwatch at Best Buy for From $300 + free shipping",
-      "description": "As one of its daily deals, Best Buy takes up to $200 off the Samsung Galaxy Watch8 Classic 46mm smartwatch. Prices start at $300 for the white Bluetooth model, while the black Bluetooth model is $350,",
-      "link": "https://www.dealnews.com/Samsung-Galaxy-Watch8-Classic-46-mm-Smartwatch-at-Best-Buy-for-From-300-free-shipping/22489499.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Best Buy",
-      "category": "Electronics & Tech",
-      "discount": 200,
-      "date_iso": "2026-12-11T09:26:37-05:00",
-      "date_display": "Dec 11, 09:26 AM"
-    },
-    {
-      "id": "DealNews-122726",
+      "id": "DealNews-205506",
       "title": "Insta360 X5 Standard Bundle 8K 360\u00b0 Action Camera for $354 + free shipping",
       "description": "With promo code \"USAFF42\", this Insta360 X5 Standard Bundle action camera is $354 at AliExpress, $86 less than Best Buy charges. It records 8K 360\u00b0 video at 30fps with dual 1/1.28\" sensors and replace",
       "link": "https://www.dealnews.com/Insta360-X5-Standard-Bundle-8-K-360-Action-Camera-for-354-free-shipping/22489495.html?iref=rss-c142",
@@ -243,7 +363,7 @@
       "date_display": "Dec 11, 09:19 AM"
     },
     {
-      "id": "DealNews-575949",
+      "id": "DealNews-929138",
       "title": "Meta Oculus Quest 3S 128GB Mixed Reality Headset for $260 + free shipping",
       "description": "This Oculus Quest 3S 128GB headset drops to $260 with promo code \"USAFF30\". That's $60 less than Amazon charges. It's an all-in-one headset with 128GB of storage and mixed reality support, and the bat",
       "link": "https://www.dealnews.com/Meta-Oculus-Quest-3-S-128-GB-Mixed-Reality-Headset-for-260-free-shipping/22489479.html?iref=rss-c142",
@@ -255,19 +375,7 @@
       "date_display": "Dec 11, 09:05 AM"
     },
     {
-      "id": "DealNews-699798",
-      "title": "Samsung MRN75R85HAFXZA 75\" 4K Micro RGB UHD Smart TV w/ Xbox Nano Controller + 2 Months Game Pass Ultimate for $1,500 + free shipping",
-      "description": "As one of its daily deals, this Samsung 75\" Micro RGB 4K TV drops to $1,499.99 at Best Buy. Plus, Best Buy adds a free Xbox Nano controller (a $50 value) to your cart automatically, and an email sent ",
-      "link": "https://www.dealnews.com/Samsung-MRN75-R85-HAFXZA-75-4-K-Micro-RGB-UHD-Smart-TV-w-Xbox-Nano-Controller-2-Months-Game-Pass-Ultimate-for-1-500-free-shipping/22489462.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Best Buy",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-12-11T08:57:55-05:00",
-      "date_display": "Dec 11, 08:57 AM"
-    },
-    {
-      "id": "DealNews-482496",
+      "id": "DealNews-788435",
       "title": "Unlocked Samsung Galaxy Z Fold8 Foldable Phones at Best Buy: $400 off + free shipping",
       "description": "As one of its daily deals, Best Buy takes $400 off every storage size of the Samsung Galaxy Z Fold8 unlocked foldable phone. The 256GB model is $1,500, with the 512GB at $1,700 and the 1TB at $2,100, ",
       "link": "https://www.dealnews.com/Unlocked-Samsung-Galaxy-Z-Fold8-Foldable-Phones-at-Best-Buy-400-off-free-shipping/22489446.html?iref=rss-c142",
@@ -279,55 +387,7 @@
       "date_display": "Dec 11, 08:44 AM"
     },
     {
-      "id": "DealNews-600787",
-      "title": "Electronics Liquidation Sale at Woot: Up to 64% off + free shipping w/ Prime",
-      "description": "Woot is clearing out a wide mix of electronics, from soundbars and microphones to camera lenses, guitar gear, and phone cases. The MUDDY Manifest Cellular Trail Camera is $83, or 69% off. Refurbished ",
-      "link": "https://www.dealnews.com/Electronics-Liquidation-Sale-at-Woot-Up-to-64-off-free-shipping-w-Prime/22481411.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 64,
-      "date_iso": "2026-12-11T08:31:33-05:00",
-      "date_display": "Dec 11, 08:31 AM"
-    },
-    {
-      "id": "DealNews-893997",
-      "title": "Smart Bracelet Fitness Tracker for $35 + free shipping",
-      "description": "Anyone wanting basic fitness and sleep tracking without committing to a premium smartwatch brand should take a look at this one, now $35 with promo code \"8741WTL0\", down from the $80 regular price. De",
-      "link": "https://www.dealnews.com/Smart-Bracelet-Fitness-Tracker-for-35-free-shipping/22458886.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-12-11T08:18:59-05:00",
-      "date_display": "Dec 11, 08:18 AM"
-    },
-    {
-      "id": "DealNews-967625",
-      "title": "Samsung S84H Series QN65S84HAEXZA 65\" 4K HDR 120Hz OLED UHD Smart TV for $900 + free shipping",
-      "description": "As one of its daily deals, Best Buy offers this Samsung S84H 65\" OLED TV for $899.99. That's the best price we've seen and a huge $1,200 savings. My Best Buy members get free shipping on all orders (i",
-      "link": "https://www.dealnews.com/products/Samsung/Samsung-S84-H-Series-QN65-S84-HAEXZA-65-4-K-HDR-120-Hz-OLED-UHD-Smart-TV/569592.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Best Buy",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-12-11T08:01:49-05:00",
-      "date_display": "Dec 11, 08:01 AM"
-    },
-    {
-      "id": "DealNews-967704",
-      "title": "Samsung Daily Deals at Best Buy: Up to 57% off + free shipping",
-      "description": "Best Buy's Deal of the Day is all Samsung, led by the 65\" Class S84H Series OLED 4K TV at $900, which is $1,200 off. Other highlights include a 27\" curved monitor at $110, a soundbar with subwoofer at",
-      "link": "https://www.dealnews.com/Samsung-Daily-Deals-at-Best-Buy-Up-to-57-off-free-shipping/22489395.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Best Buy",
-      "category": "Electronics & Tech",
-      "discount": 57,
-      "date_iso": "2026-12-11T07:48:04-05:00",
-      "date_display": "Dec 11, 07:48 AM"
-    },
-    {
-      "id": "DealNews-380581",
+      "id": "DealNews-684741",
       "title": "Apple Rollbacks at Walmart: Up to 55% off + free shipping w/ $35",
       "description": "Walmart takes up to 55% off its Apple Rollbacks across AirPods, Apple Watch models, iPads, MacBooks, AirTags, and accessories, plus Beats headphones and restored iPhones and iPads. Apple AirPods Pro 3",
       "link": "https://www.dealnews.com/Apple-Rollbacks-at-Walmart-Up-to-55-off-free-shipping-w-35/22489377.html?iref=rss-c142",
@@ -339,7 +399,7 @@
       "date_display": "Dec 11, 07:35 AM"
     },
     {
-      "id": "DealNews-809776",
+      "id": "DealNews-355113",
       "title": "TV Rollbacks at Walmart: Up to 48% off + free shipping w/ $35",
       "description": "Walmart's TV rollbacks cover TCL, VIZIO, Samsung, LG, and Sony sets, including the VIZIO 50\" Quantum 4K QLED Smart TV at $187, down from $298. At the higher end, the LG 65\" C6 Series OLED drops to $1,",
       "link": "https://www.dealnews.com/TV-Rollbacks-at-Walmart-Up-to-48-off-free-shipping-w-35/22489347.html?iref=rss-c142",
@@ -351,7 +411,7 @@
       "date_display": "Dec 11, 07:11 AM"
     },
     {
-      "id": "DealNews-067552",
+      "id": "DealNews-079586",
       "title": "Ultra Mobile Holiday Sale for 50% off plans, from $6.50/mo. + free shipping",
       "description": "Ultra Mobile's Cyber Week Sale takes 50% off its 12-month prepaid plans for new customers, with the 4GB plan dropping to $6.50 a month ($78 billed upfront), down from $13. Higher tiers follow the same",
       "link": "https://www.dealnews.com/Ultra-Mobile-Holiday-Sale-for-50-off-plans-from-6-50-mo-free-shipping/22489326.html?iref=rss-c142",
@@ -363,7 +423,7 @@
       "date_display": "Dec 11, 06:50 AM"
     },
     {
-      "id": "DealNews-890497",
+      "id": "DealNews-074659",
       "title": "Apple iPhone Holiday Deals at Best Buy: Up to $1,200 off + free shipping",
       "description": "During its Holiday Deals, Best Buy is offering up to $1,200 off iPhone 18 Pro and iPhone 18 Pro Max with qualified activation and trade-in on Verizon or AT&T, and the same maximum applies to iPhone Du",
       "link": "https://www.dealnews.com/Apple-iPhone-Holiday-Deals-at-Best-Buy-Up-to-1-200-off-free-shipping/22489271.html?iref=rss-c142",
@@ -375,7 +435,7 @@
       "date_display": "Dec 11, 06:08 AM"
     },
     {
-      "id": "DealNews-473656",
+      "id": "DealNews-391777",
       "title": "Apple Holiday Deals at Best Buy: Up to $1,200 off + free shipping",
       "description": "Best Buy takes up to $1,200 off across Apple MacBooks, iPads, iPhones, AirPods, Apple Watches, and Macs mini as Holiday Deals. A highlight is the Apple Watch Ultra 3 GPS+Cellular at $549, down from $7",
       "link": "https://www.dealnews.com/Apple-Holiday-Deals-at-Best-Buy-Up-to-1-200-off-free-shipping/22489254.html?iref=rss-c142",
@@ -387,43 +447,7 @@
       "date_display": "Dec 11, 05:59 AM"
     },
     {
-      "id": "DealNews-644771",
-      "title": "TV & Home Theater Holiday Deals at Best Buy: Up to 65% off + free shipping",
-      "description": "Best Buy has TVs from Samsung, LG, TCL, Hisense, and Insignia marked up to 65% off, including the Samsung 65\" Class R84H Micro RGB 4K TV at $900, down from $2,100. On the budget end, the Insignia 55\" ",
-      "link": "https://www.dealnews.com/TV-Home-Theater-Holiday-Deals-at-Best-Buy-Up-to-65-off-free-shipping/22489233.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Best Buy",
-      "category": "Electronics & Tech",
-      "discount": 65,
-      "date_iso": "2026-12-11T05:33:34-05:00",
-      "date_display": "Dec 11, 05:33 AM"
-    },
-    {
-      "id": "DealNews-390681",
-      "title": "Unlocked Samsung Galaxy Phone Holiday Deals at Best Buy: Up to 36% off + free shipping",
-      "description": "Best Buy has unlocked Samsung Galaxy phones at up to 36% off, led by the Galaxy S25 Edge 256GB at $700. The Galaxy S26 256GB is $850, and the Galaxy Z Fold8 foldable starts at $1,500 for 256GB. My Bes",
-      "link": "https://www.dealnews.com/Unlocked-Samsung-Galaxy-Phone-Holiday-Deals-at-Best-Buy-Up-to-36-off-free-shipping/22489219.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Best Buy",
-      "category": "Electronics & Tech",
-      "discount": 36,
-      "date_iso": "2026-12-11T05:23:09-05:00",
-      "date_display": "Dec 11, 05:23 AM"
-    },
-    {
-      "id": "DealNews-218946",
-      "title": "DJI Osmo Mobile 8 3-Axis Smartphone Gimbal Stabilizer for $89 + free shipping",
-      "description": "Smartphone videographers who want smoother handheld footage without learning a bulky rig will get the most out of this gimbal, and it's currently $20 off the $109 list price at Amazon. Deal ends Decem",
-      "link": "https://www.dealnews.com/products/DJI/DJI-Osmo-Mobile-8-3-Axis-Smartphone-Gimbal-Stabilizer/539006.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 20,
-      "date_iso": "2026-12-11T05:22:16-05:00",
-      "date_display": "Dec 11, 05:22 AM"
-    },
-    {
-      "id": "DealNews Tools-937263",
+      "id": "DealNews Tools-628617",
       "title": "JDIAG Digital Automotive Circuit Test Light for $20 + free shipping w/ Prime",
       "description": "A step up from a basic test light, this one reads actual voltage and tests for continuity, pulsing signals, and polarity, which is useful if you're diagnosing electrical faults on cars, trucks, or tra",
       "link": "https://www.dealnews.com/products/JDIAG/JDIAG-Digital-Automotive-Circuit-Test-Light/570850.html?iref=rss-c238",
@@ -435,91 +459,7 @@
       "date_display": "Dec 11, 05:18 AM"
     },
     {
-      "id": "DealNews-923325",
-      "title": "Unlocked Google Pixel Phone Holiday Deals at Best Buy: Up to $450 off + free shipping",
-      "description": "Best Buy has unlocked Google Pixel phones marked up to $450 off, including the Pixel 11 Pro 256GB at $350 off. The Pixel 11 256GB is $699, and the Pixel 10a starts at $549. Trade-in offers and 12-mont",
-      "link": "https://www.dealnews.com/Unlocked-Google-Pixel-Phone-Holiday-Deals-at-Best-Buy-Up-to-450-off-free-shipping/22489215.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Best Buy",
-      "category": "Electronics & Tech",
-      "discount": 450,
-      "date_iso": "2026-12-11T05:17:45-05:00",
-      "date_display": "Dec 11, 05:17 AM"
-    },
-    {
-      "id": "DealNews-569646",
-      "title": "DJI Mic Mini 2-Transmitter 1-Receiver Wireless Microphone System for $79 + free shipping",
-      "description": "For anyone recording video on a phone or camera without a boom operator, this compact wireless mic system picks up clean audio without extra cables, and it's currently $20 off the $99 list price at Am",
-      "link": "https://www.dealnews.com/products/DJI/DJI-Mic-Mini-2-Transmitter-1-Receiver-Wireless-Microphone-System/538999.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 20,
-      "date_iso": "2026-12-11T05:14:20-05:00",
-      "date_display": "Dec 11, 05:14 AM"
-    },
-    {
-      "id": "DealNews-703075",
-      "title": "Amazon Device Holiday Deals: Up to 60% off + free shipping w/ Prime",
-      "description": "Amazon has Ring, Blink, and Echo devices on sale, starting at $40 for the Ring Battery Doorbell. A Blink outdoor camera kit with a Sync Module is $45, and the Echo Show 8 smart display is $100. At the",
-      "link": "https://www.dealnews.com/Amazon-Device-Holiday-Deals-Up-to-60-off-free-shipping-w-Prime/22489197.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 60,
-      "date_iso": "2026-12-11T05:10:01-05:00",
-      "date_display": "Dec 11, 05:10 AM"
-    },
-    {
-      "id": "DealNews-434200",
-      "title": "Samsung 50\" M70H 4K Mini-LED Smart TV: free w/ qualifying Samsung Galaxy purchase + free shipping",
-      "description": "Best Buy is adding a free Samsung 50\" class M70H Series mini-LED 4K smart TV, priced at $380 on its own, to orders of select Galaxy phones and tablets. The Galaxy S26 Ultra and Galaxy Tab S12 Ultra st",
-      "link": "https://www.dealnews.com/Samsung-50-M70-H-4-K-Mini-LED-Smart-TV-free-w-qualifying-Samsung-Galaxy-purchase-free-shipping/22489195.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Best Buy",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-12-11T05:04:30-05:00",
-      "date_display": "Dec 11, 05:04 AM"
-    },
-    {
-      "id": "DealNews-876311",
-      "title": "Premium TV Holiday Deals at Best Buy: Up to 57% off + free shipping",
-      "description": "As a Gift-Ready Holiday Deal, Best Buy cuts up to 57% off premium Samsung, LG, and Hisense TVs through December 17, with OLED and Micro RGB models in the mix. The LG 55\" Class B6E OLED 4K TV is $700, ",
-      "link": "https://www.dealnews.com/Premium-TV-Holiday-Deals-at-Best-Buy-Up-to-57-off-free-shipping/22489175.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Best Buy",
-      "category": "Electronics & Tech",
-      "discount": 57,
-      "date_iso": "2026-12-11T04:46:37-05:00",
-      "date_display": "Dec 11, 04:46 AM"
-    },
-    {
-      "id": "DealNews-934390",
-      "title": "Niecase IP68 Waterproof Bone Conduction Swimming Headphones for $45 + free shipping",
-      "description": "At Amazon, get this Niecase IP68 Waterproof Bone Conduction Swimming Headphones for $45. It's the best deal Amazon has offered for these headphones. They're IP68 waterproof with 8GB of built-in storag",
-      "link": "https://www.dealnews.com/Niecase-IP68-Waterproof-Bone-Conduction-Swimming-Headphones-for-45-free-shipping/22489116.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-12-11T04:04:48-05:00",
-      "date_display": "Dec 11, 04:04 AM"
-    },
-    {
-      "id": "DealNews-458915",
-      "title": "Kenneth Cole 2-Piece MagSafe Card Case & Tech Pouch Set for $25 + free shipping w/ $89",
-      "description": "At Nordstrom Rack, this Kenneth Cole MagSafe card case and tech pouch set is 49% off the regular price. The set pairs a card case that attaches to a MagSafe-compatible phone with a matching zip pouch ",
-      "link": "https://www.dealnews.com/Kenneth-Cole-2-Piece-Mag-Safe-Card-Case-Tech-Pouch-Set-for-25-free-shipping-w-89/22486453.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Various",
-      "category": "Electronics & Tech",
-      "discount": 49,
-      "date_iso": "2026-12-10T16:56:46-05:00",
-      "date_display": "Dec 10, 04:56 PM"
-    },
-    {
-      "id": "DealNews Tools-085039",
+      "id": "DealNews Tools-447716",
       "title": "HPBS H50 5000A Portable Car Jump Starter w/ LCD Display for $60 + free shipping",
       "description": "This HPBS H50 jump starter is 40% off at Amazon. At $60, it sits $23 below its 90-day average price. The listing rates it at 5,000A peak output for gas engines up to 10.0L and diesel engines up to 8.0",
       "link": "https://www.dealnews.com/products/HPBS/HPBS-H50-5000-A-Portable-Car-Jump-Starter-w-LCD-Display/570591.html?iref=rss-c238",
@@ -531,7 +471,7 @@
       "date_display": "Dec 10, 03:01 PM"
     },
     {
-      "id": "DealNews Tools-554733",
+      "id": "DealNews Tools-445036",
       "title": "Autel MaxiIM KM100 Key Fob Programming Immobilizer Tool w/ 2 iKeys for $240 + free shipping",
       "description": "With promo code \"USAFF30\", this Autel MaxiIM KM100 key fob programmer with 2 iKey keys is $240, and the lowest price we could find by $189. It connects through the OBD-II port, generates a key in 60 s",
       "link": "https://www.dealnews.com/Autel-Maxi-IM-KM100-Key-Fob-Programming-Immobilizer-Tool-w-2-iKeys-for-240-free-shipping/22485844.html?iref=rss-c238",
@@ -543,7 +483,7 @@
       "date_display": "Dec 10, 09:01 AM"
     },
     {
-      "id": "DealNews Tools-456924",
+      "id": "DealNews Tools-628767",
       "title": "GM Genuine Parts Automatic Transmission 3-2 Shift Solenoid Valve for $22 + free shipping w/ Prime",
       "description": "This GM Genuine Parts 3-2 shift solenoid valve is 51% off the regular price at Amazon. That's the lowest Amazon has charged in the past year. A 24-month, unlimited-mile limited warranty covers the par",
       "link": "https://www.dealnews.com/GM-Genuine-Parts-Automatic-Transmission-3-2-Shift-Solenoid-Valve-for-22-free-shipping-w-Prime/22485804.html?iref=rss-c238",
@@ -555,7 +495,7 @@
       "date_display": "Dec 10, 08:25 AM"
     },
     {
-      "id": "DealNews Tools-100578",
+      "id": "DealNews Tools-606768",
       "title": "Zosgrew 16-Piece R134a Universal A/C Valve Core Kit for $6 + free shipping w/ Prime",
       "description": "This Zosgrew 16-piece A/C valve core kit is $2 off the regular price at Amazon. The kit includes R134a and R12 system valve cores, a valve wrench tool, and protective caps. Shipping is free for Prime ",
       "link": "https://www.dealnews.com/Zosgrew-16-Piece-R134-a-Universal-A-C-Valve-Core-Kit-for-6-free-shipping-w-Prime/22485787.html?iref=rss-c238",
@@ -567,7 +507,7 @@
       "date_display": "Dec 10, 08:16 AM"
     },
     {
-      "id": "DealNews Tools-200110",
+      "id": "DealNews Tools-138122",
       "title": "3-in-1 600D Windshield Snow Cover for $36 + free shipping",
       "description": "This Nmoiss windshield snow cover kit is $36. It's the best price we could find by $7. It's made of 600D Oxford fabric with a waterproof inner layer, and side mirror covers and an ice scraper are incl",
       "link": "https://www.dealnews.com/3-in-1-600-D-Windshield-Snow-Cover-for-36-free-shipping/22481529.html?iref=rss-c238",
@@ -579,19 +519,7 @@
       "date_display": "Dec 09, 08:45 AM"
     },
     {
-      "id": "DealNews Tools-607257",
-      "title": "All Cars Magic Pen for Car Scratches 2-Pack for $15 + free shipping w/ Prime",
-      "description": "These ZENDUDU magic pens for car scratches are $15 for a 2-pack. That's a new all-time low at Amazon, $5 below the previous low. They use a clear, waterproof liquid for light scratches and minor paint",
-      "link": "https://www.dealnews.com/All-Cars-Magic-Pen-for-Car-Scratches-2-Pack-for-15-free-shipping-w-Prime/22481450.html?iref=rss-c238",
-      "source": "DealNews Tools",
-      "retailer": "Amazon",
-      "category": "Home & Garden",
-      "discount": null,
-      "date_iso": "2026-12-09T07:50:23-05:00",
-      "date_display": "Dec 09, 07:50 AM"
-    },
-    {
-      "id": "DealNews Tools-070251",
+      "id": "DealNews Tools-251765",
       "title": "AstroAI H2 Pro Cordless Tire Inflator for $22 + free shipping w/ Prime",
       "description": "Handy for keeping tires, bike wheels, and sports equipment properly inflated without hunting for an outlet or heading to a gas station, especially useful for apartment dwellers or anyone who'd rather ",
       "link": "https://www.dealnews.com/products/Astro-AI/Astro-AI-H2-Pro-Cordless-Tire-Inflator/499557.html?iref=rss-c238",
@@ -603,7 +531,7 @@
       "date_display": "Dec 09, 05:23 AM"
     },
     {
-      "id": "DealNews Tools-318015",
+      "id": "DealNews Tools-348395",
       "title": "Lafati 5-Ton Hydraulic Car Ramps 2-Pack for $140 + free shipping",
       "description": "At Walmart, get the Lafati 5-Ton Hydraulic Car Ramps 2-Pack for $140. It's the best deal we've seen for this 2-pack. Shipping is free. Buy Now at Walmart      Features     2-pack of hydraulic car ramp",
       "link": "https://www.dealnews.com/Lafati-5-Ton-Hydraulic-Car-Ramps-2-Pack-for-140-free-shipping/22481147.html?iref=rss-c238",
@@ -615,19 +543,7 @@
       "date_display": "Dec 09, 03:56 AM"
     },
     {
-      "id": "DealNews-224876",
-      "title": "Timekettle LiveTalk AI Real-Time Translation Open-Ear Earbuds for $94 w/ Prime + free shipping",
-      "description": "Prime members get these Timekettle LiveTalk translation earbuds for $35 off the regular price of $94 at Amazon. The earbuds translate speech in real time, so wearers can hold conversations, calls, and",
-      "link": "https://www.dealnews.com/products/Timekettle/Timekettle-Live-Talk-AI-Real-Time-Translation-Open-Ear-Earbuds/569555.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 35,
-      "date_iso": "2026-12-09T00:01:00-05:00",
-      "date_display": "Dec 09, 12:01 AM"
-    },
-    {
-      "id": "DealNews Tools-355084",
+      "id": "DealNews Tools-166458",
       "title": "5000A Jump Starter w/ 150 PSI Air Compressor for $70 + free shipping",
       "description": "At Amazon, this jump starter drops to $70, down from $110. That matches the lowest new price Keepa has tracked for it. It supports up to 10.0L gas and 8.0L diesel engines and has a built-in 150 PSI ti",
       "link": "https://www.dealnews.com/5000-A-Jump-Starter-w-150-PSI-Air-Compressor-for-70-free-shipping/22477690.html?iref=rss-c238",
@@ -639,7 +555,7 @@
       "date_display": "Dec 08, 01:32 PM"
     },
     {
-      "id": "DealNews Tools-745684",
+      "id": "DealNews Tools-523899",
       "title": "AstroAI L7 Portable Tire Inflator for $23 + free shipping w/ Prime",
       "description": "At Amazon, this AstroAI L7 tire inflator is $23, down from $40. The cordless unit weighs 15 ounces and runs on a built-in battery that can fill up to eight car tires per charge. The current price is $",
       "link": "https://www.dealnews.com/products/Astro-AI/Astro-AI-L7-Portable-Tire-Inflator/484707.html?iref=rss-c238",
@@ -651,7 +567,7 @@
       "date_display": "Dec 08, 12:36 PM"
     },
     {
-      "id": "DealNews Tools-295315",
+      "id": "DealNews Tools-732126",
       "title": "Tires-Easy Tire Deals: Up to $200 off + free shipping on select tires",
       "description": "Tires-Easy offers up to $200 off a qualifying set of four tires with promo code \"NEWTREAD200\", and the lower-tier codes \"NEWTREAD150\" and \"NEWTREAD100\" are also available through January 10. Free road",
       "link": "https://www.dealnews.com/Tires-Easy-Tire-Deals-Up-to-200-off-free-shipping-on-select-tires/22477075.html?iref=rss-c238",
@@ -663,7 +579,7 @@
       "date_display": "Dec 08, 06:14 AM"
     },
     {
-      "id": "DealNews Tools-281105",
+      "id": "DealNews Tools-171935",
       "title": "AstroAI M10 6,000A Jump Starter & Air Compressor for $80 + free shipping",
       "description": "Amazon has this AstroAI M10 jump starter at $80, down from $140. That is $26 below the 90-day average price tracked by Keepa. It pairs a 6,000A peak current jump starter for gas and up to 12L diesel e",
       "link": "https://www.dealnews.com/products/Astro-AI/Astro-AI-M10-6-000-A-Jump-Starter-Air-Compressor/569298.html?iref=rss-c238",
@@ -675,7 +591,7 @@
       "date_display": "Dec 07, 05:56 PM"
     },
     {
-      "id": "DealNews Tools-865878",
+      "id": "DealNews Tools-563630",
       "title": "Ancel BS400 Smart Jump Starter System for $260 + free shipping",
       "description": "This Ancel BS400 jump starter is $260 at Amazon, down from $360. That's the all-time low at Amazon. It uses a supercapacitor instead of a battery, so it can stay connected under the hood, and it pairs",
       "link": "https://www.dealnews.com/products/Ancel/Ancel-BS400-Smart-Jump-Starter-System/569187.html?iref=rss-c238",
@@ -687,7 +603,7 @@
       "date_display": "Dec 07, 11:54 AM"
     },
     {
-      "id": "DealNews Tools-129480",
+      "id": "DealNews Tools-031121",
       "title": "Garmin Dash Cam Mini 3 1080p Dash Cam for $100 + free shipping",
       "description": "At Amazon, get the Garmin Dash Cam Mini 3 1080p Dash Cam for $100. It's the best deal we could find by $50. It records 1080p video with a 140-degree field of view, has voice control, and weighs just 1",
       "link": "https://www.dealnews.com/products/Garmin/Garmin-Dash-Cam-Mini-3-Ultracompact-1080-p-Dash-Cam/536360.html?iref=rss-c238",
@@ -699,7 +615,7 @@
       "date_display": "Dec 07, 11:25 AM"
     },
     {
-      "id": "DealNews Tools-595649",
+      "id": "DealNews Tools-653559",
       "title": "Trak-4 12V Hardwired GPS Tracker for $14 + free shipping w/ Prime",
       "description": "At Amazon, clip the on-page coupon to get the Trak-4 12V Hardwired GPS Tracker for $14. It's the best price we could find by $2. It wires into any 12V vehicle or trailer, tracks over 4G LTE in about 1",
       "link": "https://www.dealnews.com/Trak-4-12-V-Hardwired-GPS-Tracker-for-14-free-shipping-w-Prime/22472981.html?iref=rss-c238",
@@ -711,7 +627,7 @@
       "date_display": "Dec 07, 11:21 AM"
     },
     {
-      "id": "DealNews-673702",
+      "id": "DealNews-902662",
       "title": "AliExpress Christmas Sale: Up to 90% off  + coupon codes extra $2 to $58 off + free shipping",
       "description": "AliExpress is running a Christmas sale that includes a Nintendo Switch console with Neon Blue and Neon Red Joy-Con controllers for $369. It also has an off-road electric scooter with 900W peak power a",
       "link": "https://www.dealnews.com/Ali-Express-Christmas-Sale-Up-to-90-off-coupon-codes-extra-2-to-58-off-free-shipping/22472787.html?iref=rss-c142",
@@ -723,7 +639,7 @@
       "date_display": "Dec 07, 09:15 AM"
     },
     {
-      "id": "DealNews Tools-292692",
+      "id": "DealNews Tools-735600",
       "title": "Vevor 28-Piece Universal Radiator Pressure Tester Kit for $48 + free shipping",
       "description": "At Amazon, get this Vevor 28-Piece Universal Radiator Pressure Tester Kit for $48. That's the all-time low at Amazon. It has 17 color-coded test caps and 3 test covers, plus a hand pump that tests up ",
       "link": "https://www.dealnews.com/Vevor-28-Piece-Universal-Radiator-Pressure-Tester-Kit-for-48-free-shipping/22472762.html?iref=rss-c238",
@@ -735,7 +651,31 @@
       "date_display": "Dec 07, 08:49 AM"
     },
     {
-      "id": "DealNews-751015",
+      "id": "DealNews Tools-624009",
+      "title": "Sunpow Heavy Duty Garage Containment Floor Mat for $108 + free shipping",
+      "description": "At Amazon, clip the on-page coupon to get the Sunpow Heavy Duty Garage Containment Floor Mat for $109. It's the best price Amazon has charged for this garage floor mat. The 7.75-foot by 18-foot mat ha",
+      "link": "https://www.dealnews.com/Sunpow-Heavy-Duty-Garage-Containment-Floor-Mat-for-108-free-shipping/22467236.html?iref=rss-c238",
+      "source": "DealNews Tools",
+      "retailer": "Amazon",
+      "category": "Home & Garden",
+      "discount": null,
+      "date_iso": "2026-12-05T11:24:45-05:00",
+      "date_display": "Dec 05, 11:24 AM"
+    },
+    {
+      "id": "DealNews-140831",
+      "title": "Google Pixel 11 512GB 5G Android Smartphone for Mint Mobile for $365 + 1-year of Unlimited for $15/month + free shipping",
+      "description": "At Mint Mobile, the Google Pixel 11 512GB Android Smartphone is $654 off at $365, down from $1,019. The price requires buying a new 12-month Mint plan, with the 6GB option available at $180 upfront (e",
+      "link": "https://www.dealnews.com/Google-Pixel-11-512-GB-5-G-Android-Smartphone-for-Mint-Mobile-for-365-1-year-of-Unlimited-for-15-month-free-shipping/22427462.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Various",
+      "category": "Electronics & Tech",
+      "discount": 654,
+      "date_iso": "2026-11-24T03:41:00-05:00",
+      "date_display": "Nov 24, 03:41 AM"
+    },
+    {
+      "id": "DealNews-696371",
       "title": "eBay Holiday Tech Promo Code: Up to 53% off + extra 10% off + free shipping",
       "description": "Quickship Electronics via eBay is taking 10% off eligible new and open-box electronics with promo code \"NICEFIND10\", capped at $150 per use and good for up to 10 uses through December 31. The open-box",
       "link": "https://www.dealnews.com/eBay-Holiday-Tech-Promo-Code-Up-to-53-off-extra-10-off-free-shipping/22408378.html?iref=rss-c142",
@@ -745,6 +685,18 @@
       "discount": 53,
       "date_iso": "2026-11-18T06:00:36-05:00",
       "date_display": "Nov 18, 06:00 AM"
+    },
+    {
+      "id": "DealNews-887941",
+      "title": "AliExpress Singles Day Sale: Up to 77% off + extra $3 to $155 off + free shipping",
+      "description": "AliExpress is running its Singles Day Sale with markdowns of up to 77% off. This is AliExpress's biggest sale event of the year, so you're gonna find the best deals in months at the store right now, e",
+      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Various",
+      "category": "Electronics & Tech",
+      "discount": 77,
+      "date_iso": "2026-11-01T08:03:34-05:00",
+      "date_display": "Nov 01, 08:03 AM"
     }
   ]
 }
