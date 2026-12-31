@@ -1,57 +1,393 @@
 {
-  "updated": "2026-12-31 11:37 UTC",
-  "count": 56,
+  "updated": "2026-12-31 19:02 UTC",
+  "count": 62,
   "deals": [
     {
-      "id": "Slickdeals-101539",
-      "title": "2-Pk Klein Tools Fixed-Leg Sawhorses (Up to 2600-lbs. Capacity) $75 + Free S&H",
-      "description": "Lowe's has 2-Pack Klein Tools Fixed-Leg Sawhorses (66187) for $74.98. Shipping is free. \n  \nhttps://www.lowes.com/pd/Klein-To...901737?irc \n \nProduct Details: \nSupports 1300-lbs. individually and...",
-      "link": "https://slickdeals.net/f/20610654-75-fs-lowes-2-pk-klein-tools-fixed-leg-sawhorses-up-to-2600-lbs-capacity?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Lowe",
-      "category": "Tools & Hardware",
-      "discount": null,
-      "date_iso": "2026-12-31T11:18:21+00:00",
-      "date_display": "Dec 31, 11:18 AM"
-    },
-    {
-      "id": "Slickdeals-542552",
-      "title": "5-Pc Milwaukee Electrician's Pliers Hand Tool Set $60 + Free S&H",
-      "description": "Home Depot has Milwaukee Electrician's Pliers Hand Tool Set (5-Piece) for $59.97. Shipping is free. \n \nhttps://www.homedepot.com/p/Milwa.../310730449",
-      "link": "https://slickdeals.net/f/20605239-59-97-fs-hd-milwaukee-electrician-s-pliers-hand-tool-set-5-piece?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Home Depot",
-      "category": "Tools & Hardware",
-      "discount": null,
-      "date_iso": "2026-12-31T10:33:35+00:00",
-      "date_display": "Dec 31, 10:33 AM"
-    },
-    {
-      "id": "Slickdeals-980441",
-      "title": "Marvel Cosmic Invasion (Nintendo Switch) $25",
-      "description": "Amazon [amazon.com] has *Marvel Cosmic Invasion* (Nintendo Switch) for *$24.99*. *Shipping is free* with Prime or on $35+",
-      "link": "https://slickdeals.net/f/20607903-marvel-cosmic-invasion-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "id": "Slickdeals-703502",
+      "title": "Nike Men's Air Max Nuaxis Shoes (White/Black/White, Limited Sizes) from $42 + Free S&H",
+      "description": "Amazon [amazon.com] has *Nike Men's Air Max Nuaxis Shoes (7.5, White/Black/White)* for *$42.98*. *Shipping is free* w/ Prime or on $35+ orders. \n \nThat's a better price than one of the items listed...",
+      "link": "https://slickdeals.net/f/20611314-nike-men-s-air-max-nuaxis-shoes-various-sizes-42-98?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "source": "Slickdeals",
       "retailer": "Amazon",
-      "category": "Electronics & Tech",
+      "category": "Sporting Goods",
       "discount": null,
-      "date_iso": "2026-12-31T10:03:19+00:00",
-      "date_display": "Dec 31, 10:03 AM"
+      "date_iso": "2026-12-31T18:53:56+00:00",
+      "date_display": "Dec 31, 06:53 PM"
     },
     {
-      "id": "Slickdeals-852635",
-      "title": "4-Oz Idahoan Buttery Homestyle Mashed Potatoes $0.50",
-      "description": "Amazon has *Idahoan Mashed Potatoes, Buttery Homestyle, 4 oz* for *$0.50*. Free shipping with Prime or on $35+ orders. 4-pack [amazon.com] also available for $2.00. \n...",
-      "link": "https://slickdeals.net/f/20610954-idahoan-mashed-potatoes-buttery-homestyle-4-oz-free-shipping-w-prime-or-35-0-50?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "id": "Slickdeals-504173",
+      "title": "L.L.Bean Sale on Apparel, Footwear & More Up to 50% Off + Extra 15% Off Sale Styles + Free S&H on $75+",
+      "description": "https://www.llbean.com/llb/shop/3...8da9716b3d",
+      "link": "https://slickdeals.net/f/20611905-l-l-bean-sale-on-apparel-footwear-more-up-to-50-off-extra-15-off-sale-styles-free-s-h-on-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "retailer": "Various",
+      "category": "Clothing & Shoes",
+      "discount": 50,
+      "date_iso": "2026-12-31T18:38:11+00:00",
+      "date_display": "Dec 31, 06:38 PM"
+    },
+    {
+      "id": "Slickdeals-726969",
+      "title": "2-Pk XClifes Furniture Lifter Tool Jack $21.60 + Free S&H",
+      "description": "XCLife via Amazon has *2-Pack XClifes Furniture Lifter Tool Jack* on sale for $36.04 - $14.42 when you apply promo code T3G8OEPG at checkout = *$21.62*. *Shipping is free*. \n \nThanks to community...",
+      "link": "https://slickdeals.net/f/20604387-labor-saving-arm-jack-2-pack-furniture-lifter-tool-w-promo-code-21-62-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "retailer": "Amazon",
+      "category": "Tools & Hardware",
+      "discount": null,
+      "date_iso": "2026-12-31T18:18:28+00:00",
+      "date_display": "Dec 31, 06:18 PM"
+    },
+    {
+      "id": "Slickdeals-046629",
+      "title": "MicroCenter: Apple MacBook Pro: M5 Max, 64GB RAM, 2TB SSD $5000 + Store Pick Up",
+      "description": "Micro Center (in stores) has on sale for $800 off : $5799 - $800 = $4999. \n \nM5 Max Chip 18-Core CPU 40-Core GPU 614GB/s memory bandwidth \n16.3\" PROLED XDR Touchscreen Display \n64GB Unified Memory...",
+      "link": "https://slickdeals.net/f/20608518-micro-center-in-store-apple-macbook-pro-m5-max-16-inch-proled-xdr-touch-64gb-ram-2tb-ssd-late-2026-model-space-black-4999?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "retailer": "Various",
+      "category": "Electronics & Tech",
+      "discount": 800,
+      "date_iso": "2026-12-31T18:05:11+00:00",
+      "date_display": "Dec 31, 06:05 PM"
+    },
+    {
+      "id": "Slickdeals-606152",
+      "title": "Scratch & Dent: Shark UV580 Performance UltraLight DuoClean Corded Stick Vacuum $55 & More + Free S&H w/ Amazon Prime",
+      "description": "Woot [woot.com] is having a *Scratch and Dent Sale on Shark and Ninja Scratch and Dent Sale on Home and Kitchen Items*. *Log in with your Prime account to receive free shipping, otherwise it is a $6..",
+      "link": "https://slickdeals.net/f/20605266-woot-shark-and-ninja-scratch-and-dent-sale-on-home-and-kitchen-items-54-99-189-99-free-shipping-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "source": "Slickdeals",
       "retailer": "Amazon",
       "category": "Home & Garden",
       "discount": null,
-      "date_iso": "2026-12-31T07:47:24+00:00",
-      "date_display": "Dec 31, 07:47 AM"
+      "date_iso": "2026-12-31T18:01:30+00:00",
+      "date_display": "Dec 31, 06:01 PM"
     },
     {
-      "id": "DealNews-845082",
+      "id": "Slickdeals-443860",
+      "title": "SpongeBob SquarePants: Titans of the Tide (Nintendo Switch 2) $28.10",
+      "description": "Amazon has *SpongeBob SquarePants: Titans of the Tide* (Nintendo Switch 2) for *$28.11*. *Shipping is free* with Prime or on orders $35+. \n \nThanks Deal Hunter *BBQchicken* for sharing this deal \n...",
+      "link": "https://slickdeals.net/f/20607867-spongebob-squarepants-titans-of-the-tide-nintendo-switch-2-28-10?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": null,
+      "date_iso": "2026-12-31T17:47:00+00:00",
+      "date_display": "Dec 31, 05:47 PM"
+    },
+    {
+      "id": "Slickdeals-687876",
+      "title": "Sweetwater Year End Clearance up to 70% off + Free S&H",
+      "description": "Up to 70% Off: Sweetwater Year End Clearance \n \nFree shipping. \n \n_Categories_[LIST][*]Guitar [sweetwater.com][*]Guitar Amp [sweetwater.com][*]Pedal & Effects [sweetwater.com]",
+      "link": "https://slickdeals.net/f/20606937-up-to-70-off-sweetwater-year-end-clearance?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "retailer": "Various",
+      "category": "Outdoor & Lawn",
+      "discount": 70,
+      "date_iso": "2026-12-31T17:21:19+00:00",
+      "date_display": "Dec 31, 05:21 PM"
+    },
+    {
+      "id": "Slickdeals-759635",
+      "title": "Coostar Men's Insulated Waterproof Snow Boots (Black) $30 + Free S&H",
+      "description": "Coostar Winter Boots for Men Insulated Waterproof Snow Boots Cold Weather [amazon.com] is *$29.99 w/ Prime after promo code *VP9LI3DZ* (50% off)* \n* $29.99 after promo code VP9LI3DZ (50% off) vs....",
+      "link": "https://slickdeals.net/f/20542809-men-s-insulated-waterproof-snow-boots-cold-weather-winter-boots-w-promo-code-29-99-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "retailer": "Amazon",
+      "category": "Clothing & Shoes",
+      "discount": 50,
+      "date_iso": "2026-12-31T17:17:08+00:00",
+      "date_display": "Dec 31, 05:17 PM"
+    },
+    {
+      "id": "Slickdeals-669534",
+      "title": "Prime: dbsono G901 Hybrid ANC Over-Ear Bluetooth Headphones (Black) $16 + Free S&H",
+      "description": "DBsono Store via Amazon [amazon.com] has *dbsono G901 Hybrid ANC Over-Ear Bluetooth Headphones *(Black) for *$15.99*. \n*Shipping is free* with Prime or on $35+ orders. \n \n*** Previous *\ud83d\udd25Frontpage...",
+      "link": "https://slickdeals.net/f/20598192-prime-15-99-dbsono-g901-hybrid-anc-over-ear-bluetooth-headphones-black-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": null,
+      "date_iso": "2026-12-31T17:03:51+00:00",
+      "date_display": "Dec 31, 05:03 PM"
+    },
+    {
+      "id": "Slickdeals-796113",
+      "title": "259-Pc LEGO Botanicals Water Lilies Building Set $24",
+      "description": "Amazon [amazon.com] has *259-Piece LEGO Botanicals Water Lilies* for *$23.99*. *Shipping is free* w/ Prime or on $35+ orders. \n \nThat's about the same price as a comparable recent Frontpage deal (Dec.",
+      "link": "https://slickdeals.net/f/20606886-259-piece-lego-botanicals-water-lilies-23-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "retailer": "Amazon",
+      "category": "Outdoor & Lawn",
+      "discount": null,
+      "date_iso": "2026-12-31T16:28:59+00:00",
+      "date_display": "Dec 31, 04:28 PM"
+    },
+    {
+      "id": "DealNews-511753",
+      "title": "Vivitar SnapShot 12MP 1080p Point & Shoot Digital Camera for $14 + free shipping",
+      "description": "At Best Buy, this Vivitar SnapShot camera is $14, which is $2 below our mention from a month ago. Several colors are available (Black pictured). The camera's built-in memory holds over 100 pictures, s",
+      "link": "https://www.dealnews.com/products/Vivitar/Vivitar-Snap-Shot-12-MP-1080-p-Point-Shoot-Digital-Camera/578220.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Best Buy",
+      "category": "Electronics & Tech",
+      "discount": null,
+      "date_iso": "2026-12-31T13:41:34-05:00",
+      "date_display": "Dec 31, 01:41 PM"
+    },
+    {
+      "id": "DealNews-710723",
+      "title": "Energizer 30,000mAh 30W 3-Port Portable Power Bank for $30 + free shipping",
+      "description": "This Energizer 30,000mAh power bank is $30 at Best Buy. That's $20 off. It can charge three devices at once, including a laptop over USB-C, and it has a screen that shows how much power is left. My Be",
+      "link": "https://www.dealnews.com/products/Energizer/Energizer-30-000-m-Ah-30-W-3-Port-Portable-Power-Bank/536557.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Best Buy",
+      "category": "Electronics & Tech",
+      "discount": 20,
+      "date_iso": "2026-12-31T13:31:29-05:00",
+      "date_display": "Dec 31, 01:31 PM"
+    },
+    {
+      "id": "DealNews-685376",
+      "title": "Marshall Milton ANC Wireless On-Ear Noise Cancelling Headphones for $150 + free shipping",
+      "description": "Marshall's Milton ANC on-ear headphones are $150, down from $230. That's the all-time low at Amazon. They're rated to play for 50 hours with noise cancelling on or 80 hours with it off, and they fold ",
+      "link": "https://www.dealnews.com/Marshall-Milton-ANC-Wireless-On-Ear-Noise-Cancelling-Headphones-for-150-free-shipping/22554177.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": null,
+      "date_iso": "2026-12-31T13:30:01-05:00",
+      "date_display": "Dec 31, 01:30 PM"
+    },
+    {
+      "id": "DealNews-581456",
+      "title": "EcoFlow 45W Retractable 3-in-1 Charger w/ USB-C Cable for $11 w/ Prime + free shipping w/ Prime",
+      "description": "This EcoFlow 45W charger w/ a built-in retractable USB-C cable is $11 for Prime members. That's a new all-time low at Amazon, $3 below the previous one. It also has one USB-C and one USB-A port, so yo",
+      "link": "https://www.dealnews.com/Eco-Flow-45-W-Retractable-3-in-1-Charger-w-USB-C-Cable-for-11-w-Prime-free-shipping-w-Prime/22554168.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": null,
+      "date_iso": "2026-12-31T13:11:23-05:00",
+      "date_display": "Dec 31, 01:11 PM"
+    },
+    {
+      "id": "DealNews-536004",
+      "title": "Google Fitbit Air Screenless Activity Tracker for $90 + free shipping w/ Prime",
+      "description": "At Amazon, the Google Fitbit Air is $10 off. This $90 price matches the lowest that Amazon has charged for it. The screenless tracker runs for up to a week per charge, and five minutes of fast chargin",
+      "link": "https://www.dealnews.com/Google-Fitbit-Air-Screenless-Activity-Tracker-for-90-free-shipping-w-Prime/22554164.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 10,
+      "date_iso": "2026-12-31T13:05:20-05:00",
+      "date_display": "Dec 31, 01:05 PM"
+    },
+    {
+      "id": "DealNews-753284",
+      "title": "Boean Active Noise Cancelling Wireless Over-Ear Headphones for $45 + free shipping",
+      "description": "Boean's wireless noise cancelling headphones are $45 at Amazon, $135 off the regular price. That's also the all-time low for them there. They're rated for up to 120 hours per charge, have a transparen",
+      "link": "https://www.dealnews.com/Boean-Active-Noise-Cancelling-Wireless-Over-Ear-Headphones-for-45-free-shipping/22554146.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 135,
+      "date_iso": "2026-12-31T12:52:23-05:00",
+      "date_display": "Dec 31, 12:52 PM"
+    },
+    {
+      "id": "DealNews-182017",
+      "title": "Fitbit Inspire 3 Health & Fitness Tracker for $69 + free shipping",
+      "description": "At Amazon, the Fitbit Inspire 3 is $31 off the regular price. This fitness tracker is also $11 below its 90-day average price on Amazon. Shipping is free. Buy Now at Amazon      Features     tracks 24",
+      "link": "https://www.dealnews.com/products/Fitbit/Fitbit-Inspire-3-Health-Fitness-Tracker/463248.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 31,
+      "date_iso": "2026-12-31T12:48:39-05:00",
+      "date_display": "Dec 31, 12:48 PM"
+    },
+    {
+      "id": "DealNews-356942",
+      "title": "Refurb Unlocked Apple iPhone Air 256GB Smartphone for from $659 + free shipping",
+      "description": "This refurb unlocked Apple iPhone Air is $659. That's a new all-time low at Amazon, $90 under the previous one. It's got 256GB of storage and uses an eSIM, a digital version of a SIM card. The battery",
+      "link": "https://www.dealnews.com/Refurb-Unlocked-Apple-iPhone-Air-256-GB-Smartphone-for-from-659-free-shipping/22554064.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": null,
+      "date_iso": "2026-12-31T11:55:44-05:00",
+      "date_display": "Dec 31, 11:55 AM"
+    },
+    {
+      "id": "DealNews Tools-366052",
+      "title": "2500A 12V Portable Jump Starter for up to 8L Gas or 6L Diesel Engines for $24 + free shipping w/ Prime",
+      "description": "Handy for anyone who's dealt with a dead battery in winter, this jump starter handles gas engines up to 8.0L or diesel up to 6.0L, so it covers most cars and trucks. At $23.77, that's $26.18 (about 52",
+      "link": "https://www.dealnews.com/2500-A-12-V-Portable-Jump-Starter-for-up-to-8-L-Gas-or-6-L-Diesel-Engines-for-24-free-shipping-w-Prime/22535382.html?iref=rss-c238",
+      "source": "DealNews Tools",
+      "retailer": "Amazon",
+      "category": "Home & Garden",
+      "discount": null,
+      "date_iso": "2026-12-31T11:43:57-05:00",
+      "date_display": "Dec 31, 11:43 AM"
+    },
+    {
+      "id": "DealNews-670165",
+      "title": "Anker Nano 45W Smart Display USB-C Charger for $26 w/ Prime + free shipping w/ Prime",
+      "description": "At $26 for Prime members, this Anker charger matches the lowest price we've seen. It has a built-in screen that shows charging status, which you can tap to switch modes. Its automatic device recogniti",
+      "link": "https://www.dealnews.com/Anker-Nano-45-W-Smart-Display-USB-C-Charger-for-26-w-Prime-free-shipping-w-Prime/22553986.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": null,
+      "date_iso": "2026-12-31T10:52:22-05:00",
+      "date_display": "Dec 31, 10:52 AM"
+    },
+    {
+      "id": "DealNews-635169",
+      "title": "Beats Studio Pro Wireless Noise Cancelling Over-Ear Headphones for $150 + free shipping",
+      "description": "At Amazon, these Beats Studio Pro headphones in Sandstone are $150 off the regular price. They're $20 cheaper than what we saw in May and within $1 of their all-time low. The headphones have active no",
+      "link": "https://www.dealnews.com/Beats-Studio-Pro-Wireless-Noise-Cancelling-Over-Ear-Headphones-for-150-free-shipping/22553970.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 150,
+      "date_iso": "2026-12-31T10:43:48-05:00",
+      "date_display": "Dec 31, 10:43 AM"
+    },
+    {
+      "id": "DealNews-404121",
+      "title": "Walmart Resold Flash Deals: Up to 65% off + free shipping w/ $35",
+      "description": "This new batch of flash deals were recently added to Walmart's Resold section, with price drops as high as 65% on refurbished gear. It includes Samsung phones and tablets, computers, eScooters, fitnes",
+      "link": "https://www.dealnews.com/Walmart-Resold-Flash-Deals-Up-to-65-off-free-shipping-w-35/22553967.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Walmart",
+      "category": "Electronics & Tech",
+      "discount": 65,
+      "date_iso": "2026-12-31T10:34:24-05:00",
+      "date_display": "Dec 31, 10:34 AM"
+    },
+    {
+      "id": "DealNews-818843",
+      "title": "Sony ULT FIELD 3 Wireless Speaker for $120 + free shipping",
+      "description": "The Sony ULT FIELD 3 wireless speaker is $120 at Best Buy. That's $40 under the average price at Amazon over the past 90 days. It's waterproof and dustproof, runs up to 24 hours on a charge, and can c",
+      "link": "https://www.dealnews.com/Sony-ULT-FIELD-3-Wireless-Speaker-for-120-free-shipping/22553948.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": null,
+      "date_iso": "2026-12-31T10:24:11-05:00",
+      "date_display": "Dec 31, 10:24 AM"
+    },
+    {
+      "id": "DealNews-455709",
+      "title": "Apple AirPods 4 Wireless Earbuds for $84 + free shipping",
+      "description": "Walmart has the Apple AirPods 4 at $15 off. That price sits $6 below the 90-day average. The earbuds are rated for up to 30 hours of total listening time with the charging case and carry an IP54 dust,",
+      "link": "https://www.dealnews.com/Apple-Air-Pods-4-Wireless-Earbuds-for-84-free-shipping/22532450.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Walmart",
+      "category": "Electronics & Tech",
+      "discount": 15,
+      "date_iso": "2026-12-31T09:47:19-05:00",
+      "date_display": "Dec 31, 09:47 AM"
+    },
+    {
+      "id": "DealNews-771731",
+      "title": "14-in-1 Surge Protector Power Strip w/ Extension Cord for $5 + free shipping w/ $25",
+      "description": "At Amazon Haul, this 14-in-1 power strip is 53% off, dropping the price to less than $5. It combines surge protection with an extension cord and uses a US plug. Note that Prime benefits don't apply at",
+      "link": "https://www.dealnews.com/14-in-1-Surge-Protector-Power-Strip-w-Extension-Cord-for-5-free-shipping-w-25/22553876.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 53,
+      "date_iso": "2026-12-31T09:43:21-05:00",
+      "date_display": "Dec 31, 09:43 AM"
+    },
+    {
+      "id": "DealNews-099431",
+      "title": "Sony Truly Wireless Noise-Canceling Earbuds for $78 + free shipping w/ Prime",
+      "description": "At Amazon, these Sony WF-C710N noise-canceling earbuds are $52 off. They offer up to 30 hours of total battery life with the charging case. Shipping is free. Buy Now at Amazon      Features     Active",
+      "link": "https://www.dealnews.com/products/Sony-Electronics/Sony-Truly-Wireless-Noise-Canceling-Earbuds/578163.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 52,
+      "date_iso": "2026-12-31T09:42:01-05:00",
+      "date_display": "Dec 31, 09:42 AM"
+    },
+    {
+      "id": "DealNews-250058",
+      "title": "Sony Wireless On-Ear Bluetooth Headphones w/ Microphone for $38 + free shipping",
+      "description": "At Amazon, these Sony WH-CH530 headphones are $38, hitting the all-time low for Amazon. The battery is rated for up to 55 hours, and the headphones can connect to two Bluetooth devices at once. Shippi",
+      "link": "https://www.dealnews.com/products/Sony-Electronics/Sony-Wireless-On-Ear-Bluetooth-Headphones-w-Microphone/578150.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": null,
+      "date_iso": "2026-12-31T09:23:47-05:00",
+      "date_display": "Dec 31, 09:23 AM"
+    },
+    {
+      "id": "DealNews-192817",
+      "title": "Walmart Outlet Clearance at eBay: Up to 70% off + extra 8% off + free shipping",
+      "description": "Here you'll find a large selection of clearance tech, home items, and more discounted by up to 70% off. Even better, use promo code \"VIPDEC2026SAVE8\" to get an extra 8% off. Shipping is free. Deal end",
+      "link": "https://www.dealnews.com/Walmart-Outlet-Clearance-at-eBay-Up-to-70-off-extra-8-off-free-shipping/22522289.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Walmart",
+      "category": "Electronics & Tech",
+      "discount": 70,
+      "date_iso": "2026-12-31T08:48:31-05:00",
+      "date_display": "Dec 31, 08:48 AM"
+    },
+    {
+      "id": "DealNews-792832",
+      "title": "Amazon Winter Sale: Up to 60% off + free shipping w/ Prime",
+      "description": "Amazon's Winter Sale includes wearables, smart home devices, and supplements, discounted by up to 60% off. You can even save on big brands in here, with the Apple Watch Series 12 GPS 42mm smartwatch a",
+      "link": "https://www.dealnews.com/Amazon-Winter-Sale-Up-to-60-off-free-shipping-w-Prime/22553815.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 60,
+      "date_iso": "2026-12-31T08:47:36-05:00",
+      "date_display": "Dec 31, 08:47 AM"
+    },
+    {
+      "id": "DealNews-005142",
+      "title": "Apple AirPods Pro 3 Wireless Earbuds w/ Active Noise Cancellation for $199 + free shipping w/ Prime",
+      "description": "At Amazon, these Apple AirPods Pro 3 earbuds are $50 off the regular price. They have built-in heart rate sensing for workouts, live language translation, and up to 8 hours of listening per charge wit",
+      "link": "https://www.dealnews.com/Apple-Air-Pods-Pro-3-Wireless-Earbuds-w-Active-Noise-Cancellation-for-199-free-shipping-w-Prime/22553795.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 50,
+      "date_iso": "2026-12-31T08:42:00-05:00",
+      "date_display": "Dec 31, 08:42 AM"
+    },
+    {
+      "id": "DealNews-400253",
+      "title": "Apple Watch Deals at Amazon: Up to 25% off + free shipping w/ Prime",
+      "description": "Amazon has select Apple Watch Series 12 GPS 42mm models for $299, down from $399. Select 46mm GPS models are $349, down from $449. GPS + Cellular versions, which can connect without an iPhone nearby w",
+      "link": "https://www.dealnews.com/Apple-Watch-Deals-at-Amazon-Up-to-25-off-free-shipping-w-Prime/22553771.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 25,
+      "date_iso": "2026-12-31T08:09:52-05:00",
+      "date_display": "Dec 31, 08:09 AM"
+    },
+    {
+      "id": "DealNews-903636",
+      "title": "Woot Tech for Techies Clearance Sale: Up to 90% off + free shipping w/ Prime",
+      "description": "Woot's tech clearance sale includes dash cams, projectors, portable chargers, wireless headsets, security cameras, and Nintendo Switch 2 accessories, with prices starting at $9. Among the brand-name i",
+      "link": "https://www.dealnews.com/Woot-Tech-for-Techies-Clearance-Sale-Up-to-90-off-free-shipping-w-Prime/22553683.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Amazon",
+      "category": "Electronics & Tech",
+      "discount": 90,
+      "date_iso": "2026-12-31T06:51:20-05:00",
+      "date_display": "Dec 31, 06:51 AM"
+    },
+    {
+      "id": "DealNews-903589",
       "title": "All Android All the Time Sale at Woot: Up to 83% off + free shipping w/ Prime",
       "description": "Woot has unlocked Android phones and smartwatches on sale, with discounts as high as 83% in here. It includes a new 512GB Samsung Galaxy S25 Ultra for $850, which is $570 off, while a new Google Pixel",
       "link": "https://www.dealnews.com/All-Android-All-the-Time-Sale-at-Woot-Up-to-83-off-free-shipping-w-Prime/22553657.html?iref=rss-c142",
@@ -63,19 +399,7 @@
       "date_display": "Dec 31, 06:26 AM"
     },
     {
-      "id": "Slickdeals-408480",
-      "title": "Hanes Men's EcoSmart Fleece Crewneck Sweatshirt (Various) from $5.75",
-      "description": "Amazon has *Hanes Men's EcoSmart Fleece Crewneck Sweatshirt* (Various) on sale *from $5.76*. *Shipping is free* with Prime or orders $35+. \n \nThanks to Staff Member *Dealchemy* for finding this deal..",
-      "link": "https://slickdeals.net/f/20607534-hanes-men-s-ecosmart-fleece-crewneck-sweatshirt-purple-various-sizes-5-76?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Amazon",
-      "category": "Clothing & Shoes",
-      "discount": null,
-      "date_iso": "2026-12-31T06:24:25+00:00",
-      "date_display": "Dec 31, 06:24 AM"
-    },
-    {
-      "id": "DealNews-476929",
+      "id": "DealNews-071281",
       "title": "CyberPower Gaming UPS Battery Backup for $250 + free shipping",
       "description": "As one of Best Buy's daily deals, this CyberPower GX150C2 battery backup has dropped by $50. That's an all-time low for this model and $30 cheaper than what Amazon charges. It provides backup power du",
       "link": "https://www.dealnews.com/Cyber-Power-Gaming-UPS-Battery-Backup-for-250-free-shipping/22553641.html?iref=rss-c142",
@@ -87,19 +411,7 @@
       "date_display": "Dec 31, 06:10 AM"
     },
     {
-      "id": "Slickdeals-839055",
-      "title": "20-Pc CRAFTSMAN Air Accessory Kit (CMXZTSG1139NB) $10 + Free Pickup",
-      "description": "Lowe's [lowes.com] has *20-Piece Craftsman Air Compressor Accessory Kit* on sale for *$9.98*. Select *free store pickup* where available, otherwise shipping is free on orders $35+ for MyLowe's...",
-      "link": "https://slickdeals.net/f/20609979-20-piece-craftsman-air-compressor-accessory-kit-9-98-free-store-pickup-at-lowe-s-or-free-shipping-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Lowe",
-      "category": "Tools & Hardware",
-      "discount": null,
-      "date_iso": "2026-12-31T06:04:35+00:00",
-      "date_display": "Dec 31, 06:04 AM"
-    },
-    {
-      "id": "DealNews-484013",
+      "id": "DealNews-223714",
       "title": "Apple Half-Price (or Better) Year-End Deals at Best Buy: At least 50% off everything + free shipping",
       "description": "Ending today, you'll find the most highly-discounted of Best Buy's Year-End Apple deals in this sale section. It includes Geek Squad Refurbished Apple Watch Ultra models in good condition from $250, a",
       "link": "https://www.dealnews.com/Apple-Half-Price-or-Better-Year-End-Deals-at-Best-Buy-At-least-50-off-everything-free-shipping/22553628.html?iref=rss-c142",
@@ -111,7 +423,7 @@
       "date_display": "Dec 31, 05:59 AM"
     },
     {
-      "id": "DealNews-718760",
+      "id": "DealNews-764254",
       "title": "Best Buy Half-Price (or Better) Year-End Deals: At least 50% off everything + free shipping",
       "description": "Best Buy is discounting more than 12,000 products by at least 50% in this sale, including TVs, laptops, appliances, headphones, video games, and smart home gear. Brands in the mix include Apple, Samsu",
       "link": "https://www.dealnews.com/Best-Buy-Half-Price-or-Better-Year-End-Deals-At-least-50-off-everything-free-shipping/22553627.html?iref=rss-c142",
@@ -123,43 +435,7 @@
       "date_display": "Dec 31, 05:55 AM"
     },
     {
-      "id": "DealNews-528391",
-      "title": "Best Buy Year-End Sale: Up to 70% off, ending today + free shipping",
-      "description": "Best Buy's Year-End Sale has up to $500 off select MacBook models and up to 50% off select TVs. Select Apple Watch Ultra 3 models are $250 off, and select iPad Air (M4) models are up to $100 off. My B",
-      "link": "https://www.dealnews.com/Best-Buy-Year-End-Sale-Up-to-70-off-ending-today-free-shipping/22542158.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Best Buy",
-      "category": "Electronics & Tech",
-      "discount": 70,
-      "date_iso": "2026-12-31T05:47:32-05:00",
-      "date_display": "Dec 31, 05:47 AM"
-    },
-    {
-      "id": "Slickdeals-184755",
-      "title": "8\" Klein Tools Hybrid Multitool Pliers w/ Crimper & Wire Stripper $25",
-      "description": "Amazon [amazon.com] has *8-Inch Klein Tools Multitool Pliers Stripper* for *$24.97*. *Shipping is free* w/ Prime or on $35+ orders. \n \nThat's a better price than the recent Popular deal on this item..",
-      "link": "https://slickdeals.net/f/20606952-8-inch-klein-tools-j215-8cr-multitool-pliers-stripper-made-in-usa-24-97?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Amazon",
-      "category": "Tools & Hardware",
-      "discount": null,
-      "date_iso": "2026-12-31T05:46:13+00:00",
-      "date_display": "Dec 31, 05:46 AM"
-    },
-    {
-      "id": "Slickdeals-087545",
-      "title": "5-Pk Hyper Tough 25' 16 AWG Light-Duty 3-Prong Outdoor Extension Cord (5 Colors) $42.40 + Free S&H",
-      "description": "Walmart has *5-Pack Hyper Tough 25' 16 AWG Light-Duty 3-Prong Single Outlet Outdoor Extension Cord* (5 Colors) on sale for *$42.37* (~$8.48 each). *Shipping is free*. \n \nThanks to Community Member...",
-      "link": "https://slickdeals.net/f/20607141-5-pack-hyper-tough-25-ft-16-awg-3-prong-outdoor-extension-cord-single-outlet-125v-13a-5-colors-42-37?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Walmart",
-      "category": "Outdoor & Lawn",
-      "discount": null,
-      "date_iso": "2026-12-31T05:27:10+00:00",
-      "date_display": "Dec 31, 05:27 AM"
-    },
-    {
-      "id": "DealNews Tools-056818",
+      "id": "DealNews Tools-852162",
       "title": "Walmart End of Year Automotive Clearance: Up to 58% off + free shipping w/ $35",
       "description": "Walmart's Year End Automotive Clearance includes jump starters, dash cams, tire inflators, code readers for check engine lights, and car and seat covers, all discounted by up to 58%. For example, an A",
       "link": "https://www.dealnews.com/Walmart-End-of-Year-Automotive-Clearance-Up-to-58-off-free-shipping-w-35/22553595.html?iref=rss-c238",
@@ -171,7 +447,7 @@
       "date_display": "Dec 31, 05:24 AM"
     },
     {
-      "id": "DealNews-638629",
+      "id": "DealNews-222971",
       "title": "Walmart End of Year Tech Clearance: Up to 89% off + free shipping w/ $35",
       "description": "Walmart's End of Year Tech Clearance sale includes an HP 17.3\" laptop with a Ryzen 5 processor, 12GB of RAM, and a 512GB SSD for $741, down from $1,500, an Apple Watch Series 11 from $273, as well as ",
       "link": "https://www.dealnews.com/Walmart-End-of-Year-Tech-Clearance-Up-to-89-off-free-shipping-w-35/22553594.html?iref=rss-c142",
@@ -183,19 +459,7 @@
       "date_display": "Dec 31, 05:21 AM"
     },
     {
-      "id": "Slickdeals-281041",
-      "title": "DeWALT 20V MAX Cordless GRABO Suction Lifter (Tool Only) $159 + Free S&H",
-      "description": "Amazon has *DeWALT 20V MAX Cordless GRABO Suction Lifter* (Tool Only, DCE592B) for *$159*. *Shipping is free*. \n \nLowe's has *DeWALT 20V MAX Cordless GRABO Suction Lifter* (Tool Only, DCE592B) for...",
-      "link": "https://slickdeals.net/f/20607051-159-dewalt-grabo-265-lb-load-capacity-plastic-panel-paver-flooring-vacuum-lifter-in-yellow-dce592b-at-lowe-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Amazon",
-      "category": "Tools & Hardware",
-      "discount": null,
-      "date_iso": "2026-12-31T04:32:10+00:00",
-      "date_display": "Dec 31, 04:32 AM"
-    },
-    {
-      "id": "DealNews-497396",
+      "id": "DealNews-270679",
       "title": "5-Outlet Extender Surge Protector w/ 4 USB Ports for $10 + free shipping w/ Prime",
       "description": "At $10, this outlet extender matches its all-time low price on Amazon. Shipping is free for Prime members. Buy Now at Amazon",
       "link": "https://www.dealnews.com/5-Outlet-Extender-Surge-Protector-w-4-USB-Ports-for-10-free-shipping-w-Prime/22553532.html?iref=rss-c142",
@@ -207,31 +471,7 @@
       "date_display": "Dec 31, 04:19 AM"
     },
     {
-      "id": "Slickdeals-843057",
-      "title": "Roku Streaming Stick Plus 4K HDR Streaming Device w/ Voice Remote $30",
-      "description": "Amazon [amazon.com] has *Roku Streaming Stick Plus 4K HDR Streaming Device w/ Voice Remote* on sale for *$29.99*. Shipping is free w/ Prime or on orders $35+. \n \n*Compiled From Merchant's Product...",
-      "link": "https://slickdeals.net/f/20609571-roku-streaming-stick-plus-4k-hdr-streaming-device-w-voice-remote-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-12-31T04:18:09+00:00",
-      "date_display": "Dec 31, 04:18 AM"
-    },
-    {
-      "id": "Slickdeals-865906",
-      "title": "2-Pk Klein Tools Stand-Up Zipper Tool Bags (7\" & 14\") $10",
-      "description": "Amazon has *2-Pack Klein Tools Stand-Up Zipper Tool Bags* (7\" & 14\", 55559) for *$9.99*. *Shipping is free* with Prime or orders $35+ . \n \nAcme Tools has *2-Pack Klein Tools Stand-Up Zipper Tool...",
-      "link": "https://slickdeals.net/f/20608611-2-pack-klein-tools-stand-up-zipper-tool-bags-7-14-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "retailer": "Amazon",
-      "category": "Tools & Hardware",
-      "discount": null,
-      "date_iso": "2026-12-31T04:02:00+00:00",
-      "date_display": "Dec 31, 04:02 AM"
-    },
-    {
-      "id": "DealNews-275311",
+      "id": "DealNews-148133",
       "title": "Amazon Basics Full Motion Articulating TV Wall Mount for up to 55\" TVs for $16 + free shipping w/ Prime",
       "description": "At Amazon, this Amazon Basics TV wall mount drops to $16, down from $21. The full-motion arm extends up to 16\" from the wall and mounts to a single stud. Shipping is free for Prime members. Buy Now at",
       "link": "https://www.dealnews.com/Amazon-Basics-Full-Motion-Articulating-TV-Wall-Mount-for-up-to-55-TVs-for-16-free-shipping-w-Prime/22551754.html?iref=rss-c142",
@@ -243,7 +483,7 @@
       "date_display": "Dec 30, 07:08 PM"
     },
     {
-      "id": "DealNews Tools-224682",
+      "id": "DealNews Tools-323358",
       "title": "Diver Down Seat Cover Deals at Quadratec: 25% off + free shipping",
       "description": "Quadratec has Diver Down neoprene seat covers on sale while supplies last, with front and rear sets for the Jeep Wrangler going back to 1987, the Jeep Gladiator, and the Ford Bronco 4-door. Sets start",
       "link": "https://www.dealnews.com/Diver-Down-Seat-Cover-Deals-at-Quadratec-25-off-free-shipping/22551737.html?iref=rss-c238",
@@ -255,7 +495,7 @@
       "date_display": "Dec 30, 06:52 PM"
     },
     {
-      "id": "DealNews-270304",
+      "id": "DealNews-735647",
       "title": "Damaidlyth Amplified Indoor/Outdoor HD TV Antenna w/ 33-Foot Cable for $20 + free shipping w/ $35",
       "description": "This Damaidlyth amplified TV antenna is $20 at Walmart. That's down from $50. It works indoors or outdoors and has a 33-ft. coaxial cable. Shipping adds $6.99 or is free over $35. Buy Now at Walmart  ",
       "link": "https://www.dealnews.com/Damaidlyth-Amplified-Indoor-Outdoor-HD-TV-Antenna-w-33-Foot-Cable-for-20-free-shipping-w-35/22551569.html?iref=rss-c142",
@@ -267,7 +507,7 @@
       "date_display": "Dec 30, 03:40 PM"
     },
     {
-      "id": "DealNews Tools-616055",
+      "id": "DealNews Tools-106401",
       "title": "Jay Leno's Garage 5-Piece Complete Interior Care Kit for $25 + free shipping w/ $35",
       "description": "Walmart has this Jay Leno's Garage interior care kit for $25, down from $35. The set covers dashboards, seats, and glass with three 16-oz. cleaners, plus a microfiber towel and an air freshener. Shipp",
       "link": "https://www.dealnews.com/Jay-Lenos-Garage-5-Piece-Complete-Interior-Care-Kit-for-25-free-shipping-w-35/22551566.html?iref=rss-c238",
@@ -279,7 +519,7 @@
       "date_display": "Dec 30, 03:33 PM"
     },
     {
-      "id": "DealNews-929836",
+      "id": "DealNews-459382",
       "title": "Nikon Nikkor Z 24-70mm f/2.8 S Zoom Lens for Nikon Z for $1,148 + free shipping",
       "description": "Best Buy has this Nikon Nikkor Z 24-70mm f/2.8 S lens on clearance for $1,148. That's lower than Amazon has ever sold it for. It's a zoom for Nikon Z mirrorless cameras that resists dust and moisture,",
       "link": "https://www.dealnews.com/Nikon-Nikkor-Z-24-70-mm-f-2-8-S-Zoom-Lens-for-Nikon-Z-for-1-148-free-shipping/22551551.html?iref=rss-c142",
@@ -291,7 +531,7 @@
       "date_display": "Dec 30, 03:26 PM"
     },
     {
-      "id": "DealNews-450484",
+      "id": "DealNews-862494",
       "title": "SolarPlay 2,304Wh Portable Power Station for $579 + free shipping",
       "description": "This SolarPlay portable power station is $579 at Walmart, down from $1,037. Shipping adds $135, though. It's a preorder with a Jan. 31, 2027 release date, sold by SolarPlay's own store, which has a se",
       "link": "https://www.dealnews.com/Solar-Play-2-304-Wh-Portable-Power-Station-for-579-free-shipping/22551469.html?iref=rss-c142",
@@ -303,7 +543,7 @@
       "date_display": "Dec 30, 02:09 PM"
     },
     {
-      "id": "DealNews Tools-596931",
+      "id": "DealNews Tools-748609",
       "title": "BirdRock Home Snow Moover 55\" Extendable Snow Foam Brush & Ice Scraper for $18 + free shipping w/ $35",
       "description": "At Walmart, this BirdRock Home snow brush is on clearance for $21 off. Its $18 price is also an all-time low. The handle extends from 31\" to 55\", and the ice scraper detaches. Shipping adds $6.99 or i",
       "link": "https://www.dealnews.com/Bird-Rock-Home-Snow-Moover-55-Extendable-Snow-Foam-Brush-Ice-Scraper-for-18-free-shipping-w-35/22551408.html?iref=rss-c238",
@@ -315,67 +555,7 @@
       "date_display": "Dec 30, 01:28 PM"
     },
     {
-      "id": "DealNews Tools-809222",
-      "title": "2500A 12V Portable Jump Starter for up to 8L Gas or 6L Diesel Engines for $24 + free shipping w/ Prime",
-      "description": "Handy for anyone who's dealt with a dead battery in winter, this jump starter handles gas engines up to 8.0L or diesel up to 6.0L, so it covers most cars and trucks. At $23.77, that's $26.18 (about 52",
-      "link": "https://www.dealnews.com/2500-A-12-V-Portable-Jump-Starter-for-up-to-8-L-Gas-or-6-L-Diesel-Engines-for-24-free-shipping-w-Prime/22535382.html?iref=rss-c238",
-      "source": "DealNews Tools",
-      "retailer": "Amazon",
-      "category": "Home & Garden",
-      "discount": null,
-      "date_iso": "2026-12-30T12:38:20-05:00",
-      "date_display": "Dec 30, 12:38 PM"
-    },
-    {
-      "id": "DealNews-490703",
-      "title": "Ugreen 200W 6-Port GaN Desktop Charging Station for $60 + free shipping",
-      "description": "This UGREEN Nexode charging station is $30 off at Best Buy. It provides 200W of total power across six ports, and two of its USB-C ports can charge laptops at up to 100W each at the same time. My Best",
-      "link": "https://www.dealnews.com/products/UGREEN/Ugreen-200-W-6-Port-Ga-N-Desktop-Charging-Station/532969.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Best Buy",
-      "category": "Electronics & Tech",
-      "discount": 30,
-      "date_iso": "2026-12-30T11:53:42-05:00",
-      "date_display": "Dec 30, 11:53 AM"
-    },
-    {
-      "id": "DealNews-021022",
-      "title": "Anker Nano 70W 3-Port USB-C Charger for $30 + free shipping w/ Prime",
-      "description": "At Amazon, this Anker Nano charger matches its all-time low and is $3 under the price we saw in June. It's also $10 off the regular price, and a 4.9-foot USB-C cable is included. Choose from Black, Bl",
-      "link": "https://www.dealnews.com/Anker-Nano-70-W-3-Port-USB-C-Charger-for-30-free-shipping-w-Prime/22551246.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 10,
-      "date_iso": "2026-12-30T11:22:06-05:00",
-      "date_display": "Dec 30, 11:22 AM"
-    },
-    {
-      "id": "DealNews-599441",
-      "title": "Samsung M70HB 85\" 4K Mini-LED Tizen TV for $798 + free shipping",
-      "description": "This 85\" Samsung M70HB Mini-LED 4K TV is $798 at Walmart. That's $200 off the regular price. It streams 750+ free channels through Samsung TV Plus, and it has a 120Hz mode that trades away some image ",
-      "link": "https://www.dealnews.com/Samsung-M70-HB-85-4-K-Mini-LED-Tizen-TV-for-798-free-shipping/22551245.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Walmart",
-      "category": "Electronics & Tech",
-      "discount": 200,
-      "date_iso": "2026-12-30T11:20:15-05:00",
-      "date_display": "Dec 30, 11:20 AM"
-    },
-    {
-      "id": "DealNews-215164",
-      "title": "Hyper Tough 25-Foot 3-Prong Outdoor Extension Cord 5-Pack for $42 + free shipping",
-      "description": "At Walmart, this Hyper Tough extension cord 5-pack is $42, down from $71. The price works out to less than $9 for each 25-foot cord. Walmart shoppers rate the cord 4.8 out of 5 stars across more than ",
-      "link": "https://www.dealnews.com/Hyper-Tough-25-Foot-3-Prong-Outdoor-Extension-Cord-5-Pack-for-42-free-shipping/22551201.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Walmart",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-12-30T10:54:32-05:00",
-      "date_display": "Dec 30, 10:54 AM"
-    },
-    {
-      "id": "DealNews Tools-247745",
+      "id": "DealNews Tools-778542",
       "title": "TopDiag T300Pro 3-in-1 OBD2 Scanner & Battery Tester for $20 + free shipping w/ Prime",
       "description": "At $20, this TopDiag scanner matches the lowest price on record for a new one on Amazon. The handheld tool reads and clears engine trouble codes, and it also tests the car's battery, starter, and char",
       "link": "https://www.dealnews.com/Top-Diag-T300-Pro-3-in-1-OBD2-Scanner-Battery-Tester-for-20-free-shipping-w-Prime/22551199.html?iref=rss-c238",
@@ -387,103 +567,7 @@
       "date_display": "Dec 30, 10:48 AM"
     },
     {
-      "id": "DealNews-218372",
-      "title": "Panasonic W85 65\" 4K UHD Smart TV for $400 + free shipping",
-      "description": "At Amazon, this Panasonic W85 65\" TV is $100 off the regular price. The current price also matches the all-time low. Shipping is free. Buy Now at Amazon      Features     65\" 4K screen (3840x2160) w/ ",
-      "link": "https://www.dealnews.com/Panasonic-W85-65-4-K-UHD-Smart-TV-for-400-free-shipping/22551184.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 100,
-      "date_iso": "2026-12-30T10:39:37-05:00",
-      "date_display": "Dec 30, 10:39 AM"
-    },
-    {
-      "id": "DealNews-093845",
-      "title": "Portta VHS to Digital Converter w/ 5\" HD Screen for $152 + free shipping",
-      "description": "This Portta VHS to digital converter is $152. That's $19 under the 90-day average for new ones from sellers on Amazon. It saves your footage as MP4 files to USB or external drives and memory cards, an",
-      "link": "https://www.dealnews.com/Portta-VHS-to-Digital-Converter-w-5-HD-Screen-for-152-free-shipping/22551168.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-12-30T10:30:21-05:00",
-      "date_display": "Dec 30, 10:30 AM"
-    },
-    {
-      "id": "DealNews-978329",
-      "title": "TCL Q5CF 98\" 4K 144Hz QLED Fire TV for $1,000 + free shipping",
-      "description": "This 98\" TCL 4K TV is $1,000 at Best Buy. The store puts the savings at $1,500. It has Fire TV built in, a 144Hz refresh rate for smoother motion, and four HDMI ports. My Best Buy members get free shi",
-      "link": "https://www.dealnews.com/TCL-Q5-CF-98-4-K-144-Hz-QLED-Fire-TV-for-1-000-free-shipping/22551145.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Best Buy",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-12-30T10:14:16-05:00",
-      "date_display": "Dec 30, 10:14 AM"
-    },
-    {
-      "id": "DealNews-128141",
-      "title": "LG S35A 2.1-Channel Soundbar w/ Wireless Subwoofer for $150 + free shipping",
-      "description": "Best Buy has the LG S35A soundbar with a wireless subwoofer for $150. That's $70 under the comparison price the store shows. It connects to your TV with an HDMI ARC cable, plays music over Bluetooth o",
-      "link": "https://www.dealnews.com/LG-S35-A-2-1-Channel-Soundbar-w-Wireless-Subwoofer-for-150-free-shipping/22551143.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Best Buy",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-12-30T10:09:32-05:00",
-      "date_display": "Dec 30, 10:09 AM"
-    },
-    {
-      "id": "DealNews-755589",
-      "title": "JBL Quantum 100M2 Wired Gaming Headset w/ Detachable Mic for $25 + free shipping w/ Prime",
-      "description": "At Amazon, this JBL Quantum 100M2 gaming headset is $20 off. The $25 price matches its all-time low on Amazon, according to Keepa price history. The headset has a detachable mic with a mute option and",
-      "link": "https://www.dealnews.com/products/JBL/JBL-Quantum-100-M2-Wired-Gaming-Headset-w-Detachable-Mic/577873.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 20,
-      "date_iso": "2026-12-30T09:01:35-05:00",
-      "date_display": "Dec 30, 09:01 AM"
-    },
-    {
-      "id": "DealNews-623221",
-      "title": "Amazon Fire TV Soundbar Plus 3.1-Channel Soundbar w/ Dolby Atmos for $150 + free shipping",
-      "description": "At Amazon, this Fire TV Soundbar Plus costs $150, which is $42 below its 90-day average price. The 3.1-channel soundbar has a built-in subwoofer, supports Dolby Atmos and DTS:X, and includes an HDMI c",
-      "link": "https://www.dealnews.com/Amazon-Fire-TV-Soundbar-Plus-3-1-Channel-Soundbar-w-Dolby-Atmos-for-150-free-shipping/22551050.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-12-30T08:58:11-05:00",
-      "date_display": "Dec 30, 08:58 AM"
-    },
-    {
-      "id": "DealNews-618702",
-      "title": "10-Foot 12-Outlet Power Strip Tower with 4 USB Ports for $19 + free shipping w/ Prime",
-      "description": "This tower gives you 12 outlets and 4 USB ports with a 10-foot cord, and it's currently $19 off, exactly half the $38 list price. Apply coupon code \"OBPOG4K8\" for a savings of $19. Buy Now at Amazon  ",
-      "link": "https://www.dealnews.com/10-Foot-12-Outlet-Power-Strip-Tower-with-4-USB-Ports-for-19-free-shipping-w-Prime/22551030.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 19,
-      "date_iso": "2026-12-30T08:39:31-05:00",
-      "date_display": "Dec 30, 08:39 AM"
-    },
-    {
-      "id": "DealNews-200029",
-      "title": "JBL Tune Flex True Wireless Noise Cancelling Earbuds for $45 + free shipping w/ Prime",
-      "description": "At Amazon, these JBL Tune Flex earbuds drop to $45, down from $100. That price is $9 below the 90-day average. The earbuds offer active noise cancelling, up to 32 hours of battery life with the case, ",
-      "link": "https://www.dealnews.com/JBL-Tune-Flex-True-Wireless-Noise-Cancelling-Earbuds-for-45-free-shipping-w-Prime/22550945.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": null,
-      "date_iso": "2026-12-30T07:25:45-05:00",
-      "date_display": "Dec 30, 07:25 AM"
-    },
-    {
-      "id": "DealNews-881553",
+      "id": "DealNews-307187",
       "title": "Mint Mobile Premium Wireless Deal for $15/mo. for up to 1 year + free shipping",
       "description": "Mint Mobile is offering every phone plan starting with the 6GB for 6-month plan, including unlimited data, for $15 a month for new customers. The unlimited plan normally costs $30 a month, so locking ",
       "link": "https://www.dealnews.com/Mint-Mobile-Premium-Wireless-Deal-for-15-mo-for-up-to-1-year-free-shipping/22550908.html?iref=rss-c142",
@@ -495,19 +579,7 @@
       "date_display": "Dec 30, 06:46 AM"
     },
     {
-      "id": "DealNews-056160",
-      "title": "Sennheiser Accentum Open Wireless Earbuds for $37 + free shipping",
-      "description": "Clipping the on-page coupon takes these Sennheiser Accentum Open earbuds $93 off the regular price at Amazon. Their open design lets you hear your surroundings while you listen, and the charging case ",
-      "link": "https://www.dealnews.com/Sennheiser-Accentum-Open-Wireless-Earbuds-for-37-free-shipping/22550901.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Amazon",
-      "category": "Electronics & Tech",
-      "discount": 93,
-      "date_iso": "2026-12-30T06:44:35-05:00",
-      "date_display": "Dec 30, 06:44 AM"
-    },
-    {
-      "id": "DealNews Tools-742060",
+      "id": "DealNews Tools-402410",
       "title": "Tire Mechanic's Resource Plastic Tire Valve Stem Cap 100-Pack for $1 + free shipping w/ $35",
       "description": "This Tire Mechanic's Resource 100-pack at Walmart works out to just over 1 cent per valve stem cap. Shipping adds $6.99 or is free over $35. (Pickup may also be available.) Buy Now at Walmart",
       "link": "https://www.dealnews.com/Tire-Mechanics-Resource-Plastic-Tire-Valve-Stem-Cap-100-Pack-for-1-free-shipping-w-35/22550865.html?iref=rss-c238",
@@ -519,7 +591,7 @@
       "date_display": "Dec 30, 05:20 AM"
     },
     {
-      "id": "DealNews Tools-270695",
+      "id": "DealNews Tools-336209",
       "title": "VDIAGTOOL BT500 6V, 12V, & 24V Car Battery Tester for $50 w/ Prime + free shipping",
       "description": "Prime members can get this VDIAGTOOL BT500 battery tester for $10 off at Amazon. The member price is also $4 below the average price we've seen in the last 90 days. The tester handles 6V, 12V, and 24V",
       "link": "https://www.dealnews.com/VDIAGTOOL-BT500-6-V-12-V-24-V-Car-Battery-Tester-for-50-w-Prime-free-shipping/22548556.html?iref=rss-c238",
@@ -531,7 +603,7 @@
       "date_display": "Dec 29, 10:13 AM"
     },
     {
-      "id": "DealNews Tools-054790",
+      "id": "DealNews Tools-991942",
       "title": "Budge Standard Water-Resistant Motorcycle Cover w/ UV Protection for $19 + free shipping w/ $35",
       "description": "At Walmart, this Budge motorcycle cover is marked $13 off list price. It's also $6 below the lowest price for a new one from any Amazon seller in the past year. The cover fits motorcycles up to 96\" lo",
       "link": "https://www.dealnews.com/Budge-Standard-Water-Resistant-Motorcycle-Cover-w-UV-Protection-for-19-free-shipping-w-35/22548418.html?iref=rss-c238",
@@ -543,7 +615,7 @@
       "date_display": "Dec 29, 08:22 AM"
     },
     {
-      "id": "DealNews Tools-118327",
+      "id": "DealNews Tools-272912",
       "title": "Doulami 14\" Seat Belt Extender 2-Pack for $11 + free shipping w/ $35",
       "description": "At Walmart, this Doulami 14\" seat belt extender 2-pack costs $11, down from $26. Opt for pickup to avoid the $6.99 shipping charge (or get free shipping with orders of $35 or more). Buy Now at Walmart",
       "link": "https://www.dealnews.com/Doulami-14-Seat-Belt-Extender-2-Pack-for-11-free-shipping-w-35/22548369.html?iref=rss-c238",
@@ -555,7 +627,7 @@
       "date_display": "Dec 29, 07:41 AM"
     },
     {
-      "id": "DealNews Tools-045068",
+      "id": "DealNews Tools-384596",
       "title": "Atlas Force HP All Season P185/60R15 84H Passenger Tire for $46 + free shipping",
       "description": "This Atlas Force HP all-season tire is $46 at Walmart, down from $58. It's sold as a single tire and is made for sedans, minivans, and crossovers. The tread has grooves that channel water away and a p",
       "link": "https://www.dealnews.com/Atlas-Force-HP-All-Season-P185-60-R15-84-H-Passenger-Tire-for-46-free-shipping/22545739.html?iref=rss-c238",
@@ -567,7 +639,7 @@
       "date_display": "Dec 28, 01:37 PM"
     },
     {
-      "id": "DealNews Tools-336749",
+      "id": "DealNews Tools-539268",
       "title": "Walmart Automotive Clearance: Up to 75% off + free shipping w/ $35",
       "description": "Walmart is clearing out car gear, including a Redtiger A8 front and rear 4K dash cam at $80, down from $150. Jump starters, tire inflators, OBD2 scanners, and truck bed cargo bags are in the mix, too.",
       "link": "https://www.dealnews.com/Walmart-Automotive-Clearance-Up-to-75-off-free-shipping-w-35/22545695.html?iref=rss-c238",
@@ -579,7 +651,19 @@
       "date_display": "Dec 28, 01:07 PM"
     },
     {
-      "id": "DealNews Tools-898555",
+      "id": "DealNews-794560",
+      "title": "Google Pixel 11 512GB Android Smartphone for Mint Mobile for $365 + free expedited shipping",
+      "description": "At Mint Mobile, the Google Pixel 11 512GB Android Smartphone is $654 off at $365, down from $1,019. The price requires buying a new 12-month Mint plan, with the 6GB option available at $180 upfront (e",
+      "link": "https://www.dealnews.com/Google-Pixel-11-512-GB-Android-Smartphone-for-Mint-Mobile-for-365-free-expedited-shipping/22545476.html?iref=rss-c142",
+      "source": "DealNews",
+      "retailer": "Various",
+      "category": "Electronics & Tech",
+      "discount": 50,
+      "date_iso": "2026-12-28T10:32:09-05:00",
+      "date_display": "Dec 28, 10:32 AM"
+    },
+    {
+      "id": "DealNews Tools-534659",
       "title": "Ridgid 1.25\" Premium Car Cleaning Kit for $30 + free shipping",
       "description": "This RIDGID Premium Car Cleaning Kit is $30 at Home Depot, down from $55. It includes 7 tools and a 10-ft. hose, plus an adapter that connects 1.25\" accessories to a 2.5\" hose on RIDGID wet/dry shop v",
       "link": "https://www.dealnews.com/products/Ridgid/Ridgid-1-25-Premium-Car-Cleaning-Kit/73510.html?iref=rss-c238",
@@ -591,7 +675,7 @@
       "date_display": "Dec 28, 09:35 AM"
     },
     {
-      "id": "DealNews Tools-430953",
+      "id": "DealNews Tools-524045",
       "title": "Wolfbox Retractable Truck Bed Step for 2021-2027 Ford F-150 & 2022-2025 F-150 Lightning EV for $170 + free shipping",
       "description": "At Amazon, this WOLFBOX truck bed step is $20 off via the clippable coupon on the produt page, and the current price matches its all-time low. It fits 2021-2027 Ford F-150 and 2022-2025 F-150 Lightnin",
       "link": "https://www.dealnews.com/products/Wolfbox/Wolfbox-Retractable-Truck-Bed-Step-for-2021-2027-Ford-F-150-2022-2025-F-150-Lightning-EV/577038.html?iref=rss-c238",
@@ -603,7 +687,7 @@
       "date_display": "Dec 27, 03:45 PM"
     },
     {
-      "id": "DealNews Tools-992914",
+      "id": "DealNews Tools-134747",
       "title": "Wolfbox X3 Pro 2.5K Front & Rear Dash Cam for $142 + free shipping",
       "description": "At Amazon, this Wolfbox X3 Pro dash cam is 35% off the regular price. The $142 price is $21 below its 90-day average. The front camera records 2.5K video at 60 fps, and a 64GB memory card is pre-insta",
       "link": "https://www.dealnews.com/Wolfbox-X3-Pro-2-5-K-Front-Rear-Dash-Cam-for-142-free-shipping/22542772.html?iref=rss-c238",
@@ -615,7 +699,7 @@
       "date_display": "Dec 27, 03:43 PM"
     },
     {
-      "id": "DealNews Tools-715504",
+      "id": "DealNews Tools-658218",
       "title": "Garmin Tread XL Baja Chase Edition 10\" Off-Road Chase Navigator for $1,250 + free shipping",
       "description": "Amazon has this Garmin Tread XL Baja Chase Edition navigator at $1,250, down from $1,800. That price is $50 below its previous all-time low on Amazon. The 10\" touchscreen unit offers satellite team tr",
       "link": "https://www.dealnews.com/products/Garmin/Garmin-Tread-XL-Baja-Chase-Edition-10-Off-Road-Chase-Navigator/576938.html?iref=rss-c238",
@@ -627,7 +711,7 @@
       "date_display": "Dec 27, 10:02 AM"
     },
     {
-      "id": "DealNews Tools-517678",
+      "id": "DealNews Tools-049352",
       "title": "Goodyear Eagle Touring 255/45R20 105W All-Season Tire for $112 + free shipping",
       "description": "At Walmart, get this Goodyear Eagle Touring 255/45R20 105W All-Season Tire for $112. It's the best price we could find by $208. Shipping is free. Buy Now at Walmart",
       "link": "https://www.dealnews.com/Goodyear-Eagle-Touring-255-45-R20-105-W-All-Season-Tire-for-112-free-shipping/22542411.html?iref=rss-c238",
@@ -639,7 +723,7 @@
       "date_display": "Dec 27, 09:55 AM"
     },
     {
-      "id": "DealNews Tools-824022",
+      "id": "DealNews Tools-090093",
       "title": "Car Phone Holder for Magsafe for $20 + free shipping w/ Prime",
       "description": "Update: The price has changed to $19.98 since this was originally published. \n This Andery MagSafe car phone mount is $19 at Amazon, down from $36. At that price, it is a new all-time low, $2 below th",
       "link": "https://www.dealnews.com/products/Car-Phone-Holder-for-Magsafe/494832.html?iref=rss-c238",
@@ -651,28 +735,16 @@
       "date_display": "Dec 26, 10:27 AM"
     },
     {
-      "id": "DealNews-256484",
-      "title": "Mint Mobile Premium Wireless Deal for $15/mo. for up to 1 year",
-      "description": "Mint Mobile is offering every phone plan starting with the 6GB for 6-month plan, including unlimited data, for $15 a month for new customers. The unlimited plan normally costs $30 a month, so locking ",
-      "link": "https://www.dealnews.com/Mint-Mobile-Premium-Wireless-Deal-for-15-mo-for-up-to-1-year/22512336.html?iref=rss-c142",
+      "id": "DealNews-980750",
+      "title": "Mint Mobile Black Friday Premium Wireless Deal for $15/mo. for up to 1 year + free shipping",
+      "description": "During the Mint Mobile Black Friday sale, Mint Mobile is offering every phone plan, including unlimited data, for $15 a month for new customers. The unlimited plan normally costs $30 a month, so locki",
+      "link": "https://www.dealnews.com/Mint-Mobile-Black-Friday-Premium-Wireless-Deal-for-15-mo-for-up-to-1-year-free-shipping/22424654.html?iref=rss-c142",
       "source": "DealNews",
       "retailer": "Lowe",
       "category": "Electronics & Tech",
       "discount": null,
-      "date_iso": "2026-12-17T08:10:18-05:00",
-      "date_display": "Dec 17, 08:10 AM"
-    },
-    {
-      "id": "DealNews-265388",
-      "title": "Google Pixel 11 512GB 5G Android Smartphone for Mint Mobile for $365 + 1-year of Unlimited for $15/month + free shipping",
-      "description": "At Mint Mobile, the Google Pixel 11 512GB Android Smartphone is $654 off at $365, down from $1,019. The price requires buying a new 12-month Mint plan, with the 6GB option available at $180 upfront (e",
-      "link": "https://www.dealnews.com/Google-Pixel-11-512-GB-5-G-Android-Smartphone-for-Mint-Mobile-for-365-1-year-of-Unlimited-for-15-month-free-shipping/22427462.html?iref=rss-c142",
-      "source": "DealNews",
-      "retailer": "Various",
-      "category": "Electronics & Tech",
-      "discount": 654,
-      "date_iso": "2026-11-24T03:41:00-05:00",
-      "date_display": "Nov 24, 03:41 AM"
+      "date_iso": "2026-11-23T08:32:03-05:00",
+      "date_display": "Nov 23, 08:32 AM"
     }
   ]
 }
